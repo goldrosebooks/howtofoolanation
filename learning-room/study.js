@@ -93,7 +93,7 @@ async function startRoom() {
         mark.textContent = '+';
         button.append(cover, label, mark);
         list.append(button);
-        const deck = {id, name, url, button, mark, data: null, quiz: tile.hasAttribute('data-quiz')};
+        const deck = {id, name, url, button, mark, data: null, embedded: tile.hasAttribute('data-quiz') || tile.hasAttribute('data-president-reader'), presidentReader: tile.hasAttribute('data-president-reader')};
         if (originalPicker && url.pathname === currentPage.pathname) {
             initialDeck = id;
             deck.data = Promise.resolve(readCards(main));
@@ -146,7 +146,7 @@ async function startRoom() {
     function updateMatchButtons() {
         const years = new Set(Array.from(open.values(), panel => panel.year).filter(Boolean));
         for (const panel of open.values()) {
-            if (panel.deck.quiz) continue;
+            if (panel.deck.embedded) continue;
             panel.match.hidden = !panel.cards || years.size < 2;
             if (!panel.match.hidden) panel.match.textContent = 'Match other decks to ' + panel.year;
         }
@@ -179,9 +179,21 @@ async function startRoom() {
             if (longList) chooser.open = true;
             deck.button.focus();
         });
-        if (deck.quiz) {
+        if (deck.embedded) {
             const frame = document.createElement('iframe');
-            frame.className = 'study-quiz-frame';
+            frame.className = deck.presidentReader ? 'study-president-frame' : 'study-quiz-frame';
+            if (deck.presidentReader) {
+                frame.addEventListener('load', () => {
+                    const body = frame.contentDocument?.body;
+                    if (!body) return;
+                    const resize = () => { frame.style.height = Math.ceil(body.getBoundingClientRect().height) + 'px'; };
+                    resize();
+                    if ('ResizeObserver' in frame.contentWindow) {
+                        const observer = new frame.contentWindow.ResizeObserver(resize);
+                        observer.observe(body);
+                    }
+                });
+            }
             frame.title = deck.name;
             frame.src = deck.url.href;
             element.querySelector('.study-pending').replaceWith(frame);
@@ -277,7 +289,7 @@ async function startRoom() {
     function matchOthers(source) {
         const skipped = [];
         for (const panel of open.values()) {
-            if (panel.deck.quiz || panel === source || panel.year === source.year) continue;
+            if (panel.deck.embedded || panel === source || panel.year === source.year) continue;
             if (!panel.cards) {
                 panel.year = source.year;
                 continue;

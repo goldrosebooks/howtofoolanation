@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
     <link rel="stylesheet" href="learning.css">
     <link rel="stylesheet" href="study.css">
-    <script type="module" src="study.js?v=powhatan"></script>
+    <script type="module" src="study.js?v=congress"></script>
     <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
 </head>
 <body class="lr-page">
@@ -23,7 +23,7 @@
 <section class="lr-room" id="learning-room" aria-labelledby="learning-title">
     <div class="lr-room-inner">
         <h1 class="lr-room-title" id="learning-title">Learning Room</h1>
-        <p class="lr-room-intro">Explore 43 U.S. presidential elections or test yourself on a full episode of Let’s Party with Callan and Shane.</p>
+        <p class="lr-room-intro">Explore presidential elections, the presidents and their Congresses, or test yourself on a full episode of Let’s Party with Callan and Shane.</p>
         <div class="lr-decks">
             <a class="lr-tile" href="elections.html" aria-labelledby="tile-election" aria-describedby="description-election">
                 <img src="election-cover.webp" alt="" width="360" height="640" loading="lazy" decoding="async">
@@ -36,6 +36,13 @@
                 <img src="career-cover.webp" alt="" width="360" height="640" loading="lazy" decoding="async">
                 <div><h2 id="tile-career">Presidential Education &amp; Careers</h2>
                     <p id="description-career">Explore where each election winner studied and what they did before becoming president.</p>
+                    <span class="lr-open">Open deck</span>
+                </div>
+            </a>
+            <a class="lr-tile" data-president-reader href="who-controlled-congress.html" aria-labelledby="tile-congress" aria-describedby="description-congress">
+                <img src="congress-cover.webp" alt="" width="420" height="532" loading="lazy" decoding="async">
+                <div><h2 id="tile-congress">Who Controlled Congress?</h2>
+                    <p id="description-congress">See which party held the House and Senate under each president, from Buchanan through Trump.</p>
                     <span class="lr-open">Open deck</span>
                 </div>
             </a>
@@ -55,7 +62,7 @@
             <h1 class="lr-room-title" id="study-title">Learning Room</h1>
             <button type="button" class="study-text-button study-open-all">Open all decks</button>
         </header>
-        <p id="study-tip" class="study-tip">Open a deck to study it, or open several to compare. Swipe presidential cards left or right to change years, or tap an answer in the quiz.</p>
+        <p id="study-tip" class="study-tip">Open a deck to study it, or open several to compare. Swipe left or right to turn a presidential card, or tap an answer in the quiz.</p>
         <details class="study-chooser" open>
             <summary>Choose decks <span class="study-selection-count"></span></summary>
             <div class="study-deck-list" role="group" aria-label="Choose open decks"></div>

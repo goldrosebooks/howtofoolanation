@@ -44,6 +44,8 @@
 }
 .study-panel:only-child { width: min(100%, 32rem); grid-column: 1 / -1; justify-self: center; }
 .study-panel:has(.study-quiz-frame):only-child { width: min(100%, 48rem); }
+.study-president-frame { display: block; width: 100%; height: 42rem; border: 0; }
+.study-panel:has(.study-president-frame):only-child { width: min(100%, 38rem); }
 .study-quiz-frame { display: block; width: 100%; height: 32rem; border: 0; }
 .study-panel-heading { gap: .4rem; margin: -.2rem 0 .55rem; }
 .study-panel h2 { font: 700 clamp(1.15rem, 2.1vw, 1.55rem)/1.2 'Playfair Display', Georgia, serif; margin: 0; }
