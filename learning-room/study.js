@@ -93,7 +93,7 @@ async function startRoom() {
         mark.textContent = '+';
         button.append(cover, label, mark);
         list.append(button);
-        const deck = {id, name, url, button, mark, data: null, embedded: tile.hasAttribute('data-quiz') || tile.hasAttribute('data-president-reader'), presidentReader: tile.hasAttribute('data-president-reader')};
+        const deck = {id, name, url, button, mark, data: null, unit: tile.dataset.cardUnit || 'year', embedded: tile.hasAttribute('data-quiz') || tile.hasAttribute('data-president-reader'), presidentReader: tile.hasAttribute('data-president-reader')};
         if (originalPicker && url.pathname === currentPage.pathname) {
             initialDeck = id;
             deck.data = Promise.resolve(readCards(main));
@@ -121,7 +121,9 @@ async function startRoom() {
     }, {rootMargin: '400px'}) : null;
 
     function activeYear() {
-        return open.get(lastUsed)?.year || Array.from(open.values()).find(panel => panel.year)?.year;
+        const last = open.get(lastUsed);
+        return (last?.deck.unit !== 'president' ? last?.year : null)
+            || Array.from(open.values()).find(panel => panel.deck.unit !== 'president' && panel.year)?.year;
     }
 
     function saveAddress() {
@@ -144,10 +146,10 @@ async function startRoom() {
     }
 
     function updateMatchButtons() {
-        const years = new Set(Array.from(open.values(), panel => panel.year).filter(Boolean));
+        const years = new Set(Array.from(open.values()).filter(panel => panel.deck.unit !== 'president').map(panel => panel.year).filter(Boolean));
         for (const panel of open.values()) {
             if (panel.deck.embedded) continue;
-            panel.match.hidden = !panel.cards || years.size < 2;
+            panel.match.hidden = panel.deck.unit === 'president' || !panel.cards || years.size < 2;
             if (!panel.match.hidden) panel.match.textContent = 'Match other decks to ' + panel.year;
         }
     }
@@ -206,7 +208,7 @@ async function startRoom() {
             deck, element, year, cards: null, image: element.querySelector('.study-image'),
             picker: element.querySelector('.study-year'), match: element.querySelector('.study-match')
         };
-        panel.picker.setAttribute('aria-label', 'Jump to year in ' + deck.name);
+        panel.picker.setAttribute('aria-label', (deck.unit === 'president' ? 'Choose a president in ' : 'Jump to year in ') + deck.name);
         panel.picker.addEventListener('change', () => turnTo(panel, panel.picker.selectedIndex));
         const step = delta => turnTo(panel, panel.picker.selectedIndex + delta);
         for (const [selector, delta, label] of [['.study-prev', -1, 'Previous'], ['.study-next', 1, 'Next']]) {
@@ -289,7 +291,7 @@ async function startRoom() {
     function matchOthers(source) {
         const skipped = [];
         for (const panel of open.values()) {
-            if (panel.deck.embedded || panel === source || panel.year === source.year) continue;
+            if (panel.deck.embedded || panel.deck.unit === 'president' || panel === source || panel.year === source.year) continue;
             if (!panel.cards) {
                 panel.year = source.year;
                 continue;
@@ -315,7 +317,8 @@ async function startRoom() {
                 if (decks.has(id)) openDeck(id, year);
             }
         } else if (initialDeck || /^\d{4}$/.test(hash)) {
-            openDeck(initialDeck || decks.keys().next().value, /^\d{4}$/.test(hash) ? hash : null);
+            const key = (initialDeck && /^[a-z0-9][a-z0-9-]*$/i.test(hash)) || /^\d{4}$/.test(hash) ? hash : null;
+            openDeck(initialDeck || decks.keys().next().value, key);
         }
         chooser.open = !longList || !open.size;
         updateSelection();

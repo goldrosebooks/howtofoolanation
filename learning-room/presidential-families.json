@@ -1,0 +1,1468 @@
+{
+  "title": "Presidents at Home",
+  "updated": "2026-12-04",
+  "scope": "31 individual presidents, from James Buchanan onward. Nonconsecutive terms share one card.",
+  "cards": [
+    {
+      "id": "james-buchanan",
+      "name": "James Buchanan",
+      "number": "15th President",
+      "years": "1857-1861",
+      "party": "Democrat",
+      "wives": [],
+      "marriage_note": "Never married. Niece Harriet Lane was his White House hostess.",
+      "religion": [
+        [
+          "James",
+          "Presbyterian; joined after office."
+        ]
+      ],
+      "children": [],
+      "pets": "Dogs and bald eagles.",
+      "sources": [
+        "https://millercenter.org/president/buchanan",
+        "https://www.whitehousehistory.org/bios/harriet-lane",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/"
+      ]
+    },
+    {
+      "id": "abraham-lincoln",
+      "name": "Abraham Lincoln",
+      "number": "16th President",
+      "years": "1861-1865",
+      "party": "Republican",
+      "wives": [
+        [
+          "Mary Todd Lincoln",
+          "1842-1865",
+          "First lady, 1861-1865"
+        ]
+      ],
+      "religion": [
+        [
+          "Abraham",
+          "No formal church affiliation."
+        ],
+        [
+          "Mary",
+          "Presbyterian."
+        ]
+      ],
+      "children": [
+        [
+          "Robert Todd",
+          "Lawyer; U.S. secretary of war; business executive."
+        ],
+        [
+          "Edward \"Eddie\"",
+          "Died at age 3."
+        ],
+        [
+          "William \"Willie\"",
+          "Died at age 11."
+        ],
+        [
+          "Thomas \"Tad\"",
+          "Died at age 18."
+        ]
+      ],
+      "pets": "Cats, dog, goats, turkey, rabbits and ponies.",
+      "sources": [
+        "https://www.nps.gov/liho/learn/historyculture/the-lincoln-family.htm",
+        "https://arlingtoncemetery.mil/Explore/Notable-Graves/Presidents/Robert-Todd-Lincoln",
+        "https://pcusa.org/news-storytelling/blogs/historical-society-blog/lincolns-connections",
+        "https://www.whitehousehistory.org/a-special-space-lost-and-found-images-of-abraham-lincolns-white-house-stables"
+      ]
+    },
+    {
+      "id": "andrew-johnson",
+      "name": "Andrew Johnson",
+      "number": "17th President",
+      "years": "1865-1869",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Eliza McCardle",
+          "1827-1875",
+          "First lady, 1865-1869; Martha hosted"
+        ]
+      ],
+      "religion": [
+        [
+          "Andrew",
+          "No formal church affiliation."
+        ],
+        [
+          "Eliza",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Martha",
+          "White House hostess."
+        ],
+        [
+          "Charles",
+          "Army assistant surgeon."
+        ],
+        [
+          "Mary",
+          "Farm manager; homemaker."
+        ],
+        [
+          "Robert",
+          "Lawyer; legislator; presidential secretary."
+        ],
+        [
+          "Andrew Jr.",
+          "Editor; cotton-mill manager."
+        ]
+      ],
+      "pets": "No formal pets; he fed mice in his room.",
+      "sources": [
+        "https://millercenter.org/president/johnson",
+        "https://www.nps.gov/anjo/andrew-johnson-s-family.htm",
+        "https://www.nps.gov/anjo/cemeteryhist.htm",
+        "https://www.whitehousehistory.org/eliza-mccardle-johnson-conflicting-memories-and-vanishing-evidence-of-the-enslaved-past",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/"
+      ]
+    },
+    {
+      "id": "ulysses-s-grant",
+      "name": "Ulysses S. Grant",
+      "number": "18th President",
+      "years": "1869-1877",
+      "party": "Republican",
+      "wives": [
+        [
+          "Julia Boggs Dent",
+          "1848-1885",
+          "First lady, 1869-1877"
+        ]
+      ],
+      "religion": [
+        [
+          "Ulysses",
+          "Methodist ties; no formal membership."
+        ],
+        [
+          "Julia",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Frederick Dent",
+          "Army general; diplomat."
+        ],
+        [
+          "Ulysses Jr.",
+          "Lawyer; hotel developer."
+        ],
+        [
+          "Ellen \"Nellie\"",
+          "World's Fair board leader."
+        ],
+        [
+          "Jesse Root",
+          "Engineer; businessman; author."
+        ]
+      ],
+      "pets": "Dogs, horses and ponies.",
+      "sources": [
+        "https://millercenter.org/president/grant",
+        "https://www.nps.gov/people/ulysses-s-grant-jr.htm",
+        "https://www.nps.gov/people/ellen-wrenshall-grant.htm",
+        "https://www.nps.gov/people/jesse-root-grant-ii.htm",
+        "https://www.pbs.org/wgbh/americanexperience/features/godinamerica-white-house/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/",
+        "https://static.c-span.org/firstLadies/Transcript/20.pdf",
+        "https://www.umc.org/content/many-us-presidents-have-methodist-ties"
+      ]
+    },
+    {
+      "id": "rutherford-b-hayes",
+      "name": "Rutherford B. Hayes",
+      "number": "19th President",
+      "years": "1877-1881",
+      "party": "Republican",
+      "wives": [
+        [
+          "Lucy Ware Webb",
+          "1852-1889",
+          "First lady, 1877-1881"
+        ]
+      ],
+      "religion": [
+        [
+          "Rutherford",
+          "Methodist ties."
+        ],
+        [
+          "Lucy",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Birchard",
+          "Lawyer."
+        ],
+        [
+          "Webb",
+          "Army officer; industrialist."
+        ],
+        [
+          "Rutherford",
+          "Banker; librarian."
+        ],
+        [
+          "Joseph",
+          "Died at age 1."
+        ],
+        [
+          "George",
+          "Died at age 1."
+        ],
+        [
+          "Fanny",
+          "Family companion; homemaker."
+        ],
+        [
+          "Scott",
+          "Business executive."
+        ],
+        [
+          "Manning",
+          "Died at age 1."
+        ]
+      ],
+      "pets": "Dogs, cats, goats and birds.",
+      "sources": [
+        "https://millercenter.org/president/hayes",
+        "https://millercenter.org/president/hayes/life-in-brief",
+        "https://www.rbhayes.org/hayes/hayes-children/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/"
+      ]
+    },
+    {
+      "id": "james-a-garfield",
+      "name": "James A. Garfield",
+      "number": "20th President",
+      "years": "1881",
+      "party": "Republican",
+      "wives": [
+        [
+          "Lucretia Rudolph",
+          "1858-1881",
+          "First lady, 1881"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Disciples of Christ."
+        ]
+      ],
+      "children": [
+        [
+          "Eliza Arabella",
+          "Died at age 3."
+        ],
+        [
+          "Harry Augustus",
+          "Lawyer; college president."
+        ],
+        [
+          "James Rudolph",
+          "Lawyer; U.S. interior secretary."
+        ],
+        [
+          "Mary \"Mollie\"",
+          "Homemaker."
+        ],
+        [
+          "Irvin McDowell",
+          "Lawyer."
+        ],
+        [
+          "Abram",
+          "Architect."
+        ],
+        [
+          "Edward",
+          "Died at age 1."
+        ]
+      ],
+      "pets": "Dog and canary.",
+      "sources": [
+        "https://millercenter.org/president/garfield",
+        "https://www.nps.gov/jaga/meet-the-children-of-president-and-mrs-garfield.htm",
+        "https://www.nps.gov/people/lucretia-r-garfield-a-remarkable-life.htm",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/"
+      ]
+    },
+    {
+      "id": "chester-a-arthur",
+      "name": "Chester A. Arthur",
+      "number": "21st President",
+      "years": "1881-1885",
+      "party": "Republican",
+      "wives": [
+        [
+          "Ellen Lewis Herndon",
+          "1859-1880",
+          "Died before he became president"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "William Lewis",
+          "Died at age 3."
+        ],
+        [
+          "Chester Alan Jr.",
+          "Investor; sportsman."
+        ],
+        [
+          "Ellen \"Nell\"",
+          "Private family life."
+        ]
+      ],
+      "pets": "Rabbits and horses.",
+      "sources": [
+        "https://millercenter.org/president/arthur",
+        "https://www.whitehousehistory.org/bios/ellen-arthur",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/",
+        "https://findingaids.loc.gov/exist_collections/ead3pdf/mss/2011/ms011190.pdf"
+      ]
+    },
+    {
+      "id": "grover-cleveland",
+      "name": "Grover Cleveland",
+      "number": "22nd & 24th President",
+      "years": "1885-1889; 1893-1897",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Frances Folsom",
+          "1886-1908",
+          "First lady, 1886-1889 and 1893-1897"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Presbyterian."
+        ]
+      ],
+      "children_label": "5 with Frances + 1 reported",
+      "children": [
+        [
+          "Ruth",
+          "Died at age 12."
+        ],
+        [
+          "Esther",
+          "Wartime volunteer; teacher."
+        ],
+        [
+          "Marion",
+          "Private family life."
+        ],
+        [
+          "Richard Folsom",
+          "Lawyer."
+        ],
+        [
+          "Francis Grover",
+          "Actor; theater producer."
+        ],
+        [
+          "Oscar Folsom",
+          "Physician; paternity disputed."
+        ]
+      ],
+      "pets": "Dogs, birds and fish.",
+      "sources": [
+        "https://millercenter.org/president/cleveland",
+        "https://www.whitehousehistory.org/bios/grover-cleveland",
+        "https://www.presidentialpetmuseum.com/whitehousepets-3/",
+        "https://www.whitehousehistory.org/photos/francis-grover-cleveland-acting-in-a-play",
+        "https://en.wikipedia.org/wiki/James_E._King_Jr.",
+        "https://en.wikipedia.org/wiki/Richard_F._Cleveland"
+      ]
+    },
+    {
+      "id": "benjamin-harrison",
+      "name": "Benjamin Harrison",
+      "number": "23rd President",
+      "years": "1889-1893",
+      "party": "Republican",
+      "wives": [
+        [
+          "Caroline Lavinia Scott",
+          "1853-1892",
+          "First lady, 1889-1892"
+        ],
+        [
+          "Mary Lord Dimmick",
+          "1896-1901",
+          "Married after his presidency"
+        ]
+      ],
+      "religion": [
+        [
+          "Benjamin / Caroline",
+          "Presbyterian."
+        ]
+      ],
+      "children": [
+        [
+          "Russell Benjamin",
+          "Businessman; Army officer."
+        ],
+        [
+          "Mary \"Mamie\"",
+          "White House hostess."
+        ],
+        [
+          "Unnamed child",
+          "Died as a newborn in 1861."
+        ],
+        [
+          "Elizabeth",
+          "Lawyer."
+        ]
+      ],
+      "pets": "Dogs, goat and opossums.",
+      "sources": [
+        "https://millercenter.org/president/bharrison",
+        "https://www.whitehousehistory.org/bios/caroline-harrison",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://bhpsite.org/learn/the-harrison-family/caroline-scott-harrison/"
+      ],
+      "children_label": "4, including an infant loss"
+    },
+    {
+      "id": "william-mckinley",
+      "name": "William McKinley",
+      "number": "25th President",
+      "years": "1897-1901",
+      "party": "Republican",
+      "wives": [
+        [
+          "Ida Saxton",
+          "1871-1901",
+          "First lady, 1897-1901"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Katherine",
+          "Died at age 3."
+        ],
+        [
+          "Ida",
+          "Died in infancy."
+        ]
+      ],
+      "pets": "Parrot, cats and roosters.",
+      "sources": [
+        "https://millercenter.org/president/mckinley",
+        "https://www.whitehousehistory.org/bios/ida-mckinley",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://miumcarchives.org/files/original/0946d00be44cf37b4f4b2de302d7841795765c30.pdf",
+        "https://api.pageplace.de/preview/DT0400.9781612776712_A23979787/preview-9781612776712_A23979787.pdf"
+      ]
+    },
+    {
+      "id": "theodore-roosevelt",
+      "name": "Theodore Roosevelt",
+      "number": "26th President",
+      "years": "1901-1909",
+      "party": "Republican",
+      "wives": [
+        [
+          "Alice Hathaway Lee",
+          "1880-1884",
+          "Mother of Alice"
+        ],
+        [
+          "Edith Kermit Carow",
+          "1886-1919",
+          "First lady, 1901-1909; mother of five"
+        ]
+      ],
+      "religion": [
+        [
+          "Theodore",
+          "Dutch Reformed."
+        ],
+        [
+          "Edith",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Alice Lee",
+          "Writer and columnist."
+        ],
+        [
+          "Theodore Jr.",
+          "Army officer; governor of Puerto Rico."
+        ],
+        [
+          "Kermit",
+          "Explorer; shipping executive."
+        ],
+        [
+          "Ethel Carow",
+          "Nurse; Red Cross volunteer."
+        ],
+        [
+          "Archibald",
+          "Army officer; investment banker."
+        ],
+        [
+          "Quentin",
+          "World War I pilot; died at age 20."
+        ]
+      ],
+      "pets": "Dogs, pony, badger, macaw, snake, pig, lizard, rabbit, chickens, guinea pigs, owl and hyena.",
+      "sources": [
+        "https://www.trlibrary.com/tr/presidency/white-house-family",
+        "https://www.fdrlibrary.org/genealogy",
+        "https://www.nps.gov/people/alice-roosevelt-longworth.htm",
+        "https://www.nps.gov/people/archibald-roosevelt.htm",
+        "https://www.theodorerooseveltcenter.org/digital-library/o307840/",
+        "https://www.nps.gov/thrb/learn/historyculture/the-roosevelt-pets.htm"
+      ]
+    },
+    {
+      "id": "william-howard-taft",
+      "name": "William Howard Taft",
+      "number": "27th President",
+      "years": "1909-1913",
+      "party": "Republican",
+      "wives": [
+        [
+          "Helen Herron",
+          "1886-1930",
+          "First lady, 1909-1913"
+        ]
+      ],
+      "religion": [
+        [
+          "William",
+          "Unitarian."
+        ],
+        [
+          "Helen",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Robert Alphonso",
+          "Lawyer; U.S. senator."
+        ],
+        [
+          "Helen Herron",
+          "Professor; college dean."
+        ],
+        [
+          "Charles Phelps",
+          "Lawyer; Cincinnati mayor."
+        ]
+      ],
+      "pets": "Cows and dog.",
+      "sources": [
+        "https://millercenter.org/president/taft",
+        "https://static.c-spanvideo.org/firstLadies/Transcript/28.pdf",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/"
+      ]
+    },
+    {
+      "id": "woodrow-wilson",
+      "name": "Woodrow Wilson",
+      "number": "28th President",
+      "years": "1913-1921",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Ellen Louise Axson",
+          "1885-1914",
+          "First lady, 1913-1914"
+        ],
+        [
+          "Edith Bolling Galt",
+          "1915-1924",
+          "First lady, 1915-1921"
+        ]
+      ],
+      "religion": [
+        [
+          "Woodrow / Ellen",
+          "Presbyterian."
+        ],
+        [
+          "Edith",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Margaret Woodrow",
+          "Singer; White House hostess."
+        ],
+        [
+          "Jessie Woodrow",
+          "Social reformer."
+        ],
+        [
+          "Eleanor Randolph",
+          "Author."
+        ]
+      ],
+      "pets": "Dogs, cat, sheep and songbirds.",
+      "sources": [
+        "https://millercenter.org/president/wilson",
+        "https://www.whitehousehistory.org/bios/ellen-wilson",
+        "https://www.whitehousehistory.org/bios/edith-wilson",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://www.whitehousehistory.org/pioneering-women-of-the-woodrow-wilson-white-house-1913-1921",
+        "https://static.c-span.org/firstLadies/Transcript/29.pdf"
+      ]
+    },
+    {
+      "id": "warren-g-harding",
+      "name": "Warren G. Harding",
+      "number": "29th President",
+      "years": "1921-1923",
+      "party": "Republican",
+      "wives": [
+        [
+          "Florence Kling DeWolfe",
+          "1891-1923",
+          "First lady, 1921-1923"
+        ]
+      ],
+      "religion": [
+        [
+          "Warren",
+          "Baptist."
+        ],
+        [
+          "Florence",
+          "Methodist."
+        ]
+      ],
+      "children_label": "1 daughter + 1 stepson",
+      "children": [
+        [
+          "Elizabeth Ann",
+          "Private life; daughter with Nan Britton."
+        ],
+        [
+          "Marshall DeWolfe",
+          "Florence's son; died at age 34."
+        ]
+      ],
+      "pets": "Dogs, canaries and squirrel.",
+      "sources": [
+        "https://millercenter.org/president/harding",
+        "https://hardingpresidentialsites.org/resources/",
+        "https://abcnews.com/Politics/president-warren-hardings-love-child-confirmed-dna-testing/story?id=33060408",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://hardingpresidentialsites.org/florence-harding/",
+        "https://verdict.justia.com/2015/08/21/resolving-race-and-paternity-questions-about-president-warren-g-harding"
+      ]
+    },
+    {
+      "id": "calvin-coolidge",
+      "name": "Calvin Coolidge",
+      "number": "30th President",
+      "years": "1923-1929",
+      "party": "Republican",
+      "wives": [
+        [
+          "Grace Anna Goodhue",
+          "1905-1933",
+          "First lady, 1923-1929"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Congregationalist."
+        ]
+      ],
+      "children": [
+        [
+          "John",
+          "Business owner; railroad worker."
+        ],
+        [
+          "Calvin Jr.",
+          "Died at age 16."
+        ]
+      ],
+      "pets": "Dogs, cats, raccoons, birds, donkey and bobcat. Exotic animal gifts went to zoos.",
+      "sources": [
+        "https://millercenter.org/president/coolidge",
+        "https://www.whitehousehistory.org/bios/grace-coolidge",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://coolidgefoundation.org/blog/the-presidents-son-and-the-railroad/",
+        "https://coolidgefoundation.org/presidency/accomplishments/"
+      ]
+    },
+    {
+      "id": "herbert-hoover",
+      "name": "Herbert Hoover",
+      "number": "31st President",
+      "years": "1929-1933",
+      "party": "Republican",
+      "wives": [
+        [
+          "Lou Henry",
+          "1899-1944",
+          "First lady, 1929-1933"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Quaker."
+        ]
+      ],
+      "children": [
+        [
+          "Herbert Jr.",
+          "Engineer; U.S. undersecretary of state."
+        ],
+        [
+          "Allan Henry",
+          "Engineer; businessman."
+        ]
+      ],
+      "pets": "Dogs; his son also kept alligators.",
+      "sources": [
+        "https://millercenter.org/president/hoover",
+        "https://hoover.archives.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://hoover.blogs.archives.gov/2018/07/25/what-ever-happened-to-herbert-hoovers-kids/",
+        "https://www.herberthoover.org/p/lou-henry-hoover.html"
+      ]
+    },
+    {
+      "id": "franklin-d-roosevelt",
+      "name": "Franklin D. Roosevelt",
+      "number": "32nd President",
+      "years": "1933-1945",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Eleanor Roosevelt",
+          "1905-1945",
+          "First lady, 1933-1945"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Anna Eleanor",
+          "Writer; editor; presidential aide."
+        ],
+        [
+          "James",
+          "Marine officer; U.S. congressman."
+        ],
+        [
+          "Franklin (1909)",
+          "Died in infancy."
+        ],
+        [
+          "Elliott",
+          "Army Air Forces general; author."
+        ],
+        [
+          "Franklin Jr.",
+          "U.S. congressman; businessman."
+        ],
+        [
+          "John Aspinwall",
+          "Businessman."
+        ]
+      ],
+      "pets": "Dogs.",
+      "sources": [
+        "https://millercenter.org/president/fdroosevelt",
+        "https://www.fdrlibrary.org/genealogy",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://www.fdrlibrary.org/partnership",
+        "https://fdr.blogs.archives.gov/2018/01/31/sons-of-the-commander-in-chief-the-roosevelt-boys-in-world-war-ii/"
+      ]
+    },
+    {
+      "id": "harry-s-truman",
+      "name": "Harry S. Truman",
+      "number": "33rd President",
+      "years": "1945-1953",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Bess Wallace",
+          "1919-1972",
+          "First lady, 1945-1953"
+        ]
+      ],
+      "religion": [
+        [
+          "Harry",
+          "Baptist."
+        ],
+        [
+          "Bess",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Mary Margaret",
+          "Singer; mystery writer."
+        ]
+      ],
+      "pets": "Dogs received as gifts, then rehomed.",
+      "sources": [
+        "https://millercenter.org/president/truman",
+        "https://www.trumanlibrary.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-2/",
+        "https://www.trumanlibrary.gov/library/personal-papers/records-trinity-episcopal-church"
+      ]
+    },
+    {
+      "id": "dwight-d-eisenhower",
+      "name": "Dwight D. Eisenhower",
+      "number": "34th President",
+      "years": "1953-1961",
+      "party": "Republican",
+      "wives": [
+        [
+          "Mamie Doud",
+          "1916-1969",
+          "First lady, 1953-1961"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Presbyterian."
+        ]
+      ],
+      "children": [
+        [
+          "Doud Dwight",
+          "Died at age 3."
+        ],
+        [
+          "John Sheldon",
+          "Army officer; diplomat; historian."
+        ]
+      ],
+      "pets": "Dog and parakeet.",
+      "sources": [
+        "https://millercenter.org/president/eisenhower",
+        "https://www.eisenhowerlibrary.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://pcusa.org/news-storytelling/blogs/historical-society-blog/eisenhower-peace-and-presbyterianism",
+        "https://www.eisenhowerlibrary.gov/eisenhowers"
+      ]
+    },
+    {
+      "id": "john-f-kennedy",
+      "name": "John F. Kennedy",
+      "number": "35th President",
+      "years": "1961-1963",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Jacqueline Lee Bouvier",
+          "1953-1963",
+          "First lady, 1961-1963"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Roman Catholic."
+        ]
+      ],
+      "children_label": "4, including a stillbirth",
+      "children": [
+        [
+          "Arabella",
+          "Stillborn in 1956."
+        ],
+        [
+          "Caroline",
+          "Diplomat; lawyer; author."
+        ],
+        [
+          "John Jr.",
+          "Lawyer; magazine publisher."
+        ],
+        [
+          "Patrick",
+          "Died at 2 days old."
+        ]
+      ],
+      "pets": "Dogs, cat, ponies, horses, birds, hamsters and rabbit.",
+      "sources": [
+        "https://millercenter.org/president/kennedy",
+        "https://www.jfklibrary.org/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://www.jfklibrary.org/sites/default/files/2018-04/JKO_Finding_Aid_February_2012.pdf"
+      ]
+    },
+    {
+      "id": "lyndon-b-johnson",
+      "name": "Lyndon B. Johnson",
+      "number": "36th President",
+      "years": "1963-1969",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Lady Bird Taylor",
+          "1934-1973",
+          "First lady, 1963-1969"
+        ]
+      ],
+      "religion": [
+        [
+          "Lyndon",
+          "Disciples of Christ."
+        ],
+        [
+          "Lady Bird",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Lynda Bird",
+          "Writer; literacy advocate."
+        ],
+        [
+          "Luci Baines",
+          "Businesswoman; philanthropist."
+        ]
+      ],
+      "pets": "Dogs, hamsters and lovebirds.",
+      "sources": [
+        "https://millercenter.org/president/lbjohnson",
+        "https://www.lbjlibrary.org/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://www.wildflower.org/family-garden/lyndas-library",
+        "https://lbjsummitonrace.org/about/participants/luci.html",
+        "https://www.nps.gov/places/trinity-lutheran-church.htm",
+        "https://lbjlibrary.org/life-and-legacy/the-man-himself/lbj-and-religion"
+      ]
+    },
+    {
+      "id": "richard-nixon",
+      "name": "Richard Nixon",
+      "number": "37th President",
+      "years": "1969-1974",
+      "party": "Republican",
+      "wives": [
+        [
+          "Pat Ryan",
+          "1940-1993",
+          "First lady, 1969-1974"
+        ]
+      ],
+      "religion": [
+        [
+          "Richard",
+          "Quaker."
+        ],
+        [
+          "Pat",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Patricia \"Tricia\"",
+          "Author."
+        ],
+        [
+          "Julie",
+          "Author; historian."
+        ]
+      ],
+      "pets": "Dogs.",
+      "sources": [
+        "https://millercenter.org/president/nixon",
+        "https://www.nixonlibrary.gov/president/first-lady-pat-nixon",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/"
+      ]
+    },
+    {
+      "id": "gerald-ford",
+      "name": "Gerald Ford",
+      "number": "38th President",
+      "years": "1974-1977",
+      "party": "Republican",
+      "wives": [
+        [
+          "Betty Bloomer",
+          "1948-2006",
+          "First lady, 1974-1977"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Michael",
+          "Minister; university administrator."
+        ],
+        [
+          "John \"Jack\"",
+          "Journalist; businessman."
+        ],
+        [
+          "Steven",
+          "Actor; rodeo rider."
+        ],
+        [
+          "Susan",
+          "Photographer; author."
+        ]
+      ],
+      "pets": "Dogs and cat.",
+      "sources": [
+        "https://millercenter.org/president/ford",
+        "https://www.fordlibrarymuseum.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://foundersday.wfu.edu/medallion-of-merit/michael-gerald-ford/",
+        "https://geraldrfordfoundation.org/trustees/steve-ford"
+      ]
+    },
+    {
+      "id": "jimmy-carter",
+      "name": "Jimmy Carter",
+      "number": "39th President",
+      "years": "1977-1981",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Rosalynn Smith",
+          "1946-2023",
+          "First lady, 1977-1981"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Baptist."
+        ]
+      ],
+      "children": [
+        [
+          "John \"Jack\"",
+          "Businessman; political candidate."
+        ],
+        [
+          "James \"Chip\"",
+          "Businessman; political organizer."
+        ],
+        [
+          "Donnel \"Jeff\"",
+          "Technology entrepreneur."
+        ],
+        [
+          "Amy",
+          "Artist; author; activist."
+        ]
+      ],
+      "pets": "Dogs and cat.",
+      "sources": [
+        "https://millercenter.org/president/carter",
+        "https://www.jimmycarterlibrary.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://www.georgiaencyclopedia.org/articles/history-archaeology/carter-family",
+        "https://www.jimmycarterlibrary.gov/the-carters/genealogical-information"
+      ]
+    },
+    {
+      "id": "ronald-reagan",
+      "name": "Ronald Reagan",
+      "number": "40th President",
+      "years": "1981-1989",
+      "party": "Republican",
+      "wives": [
+        [
+          "Jane Wyman",
+          "1940-1949",
+          "Mother of Maureen, Michael and Christine"
+        ],
+        [
+          "Nancy Davis",
+          "1952-2004",
+          "First lady, 1981-1989"
+        ]
+      ],
+      "religion": [
+        [
+          "Ronald",
+          "Disciples of Christ; Presbyterian ties."
+        ],
+        [
+          "Nancy",
+          "Presbyterian."
+        ]
+      ],
+      "children_label": "5, including 1 adopted",
+      "children": [
+        [
+          "Maureen",
+          "Actress; political activist."
+        ],
+        [
+          "Michael",
+          "Radio host; author; adopted."
+        ],
+        [
+          "Christine",
+          "Died at birth in 1947."
+        ],
+        [
+          "Patricia \"Patti\"",
+          "Author; actress."
+        ],
+        [
+          "Ron",
+          "Ballet dancer; commentator."
+        ]
+      ],
+      "pets": "Dogs.",
+      "sources": [
+        "https://millercenter.org/president/reagan",
+        "https://www.reaganlibrary.gov/reagans/ronald-reagan/ronald-reagans-family",
+        "https://www.reaganlibrary.gov/public/2024-09/VerticalFile_RRbiographicalSketches1.pdf",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://www.reaganlibrary.gov/reagans/ronald-reagan/facts-about-ronald-reagan",
+        "https://www.reaganlibrary.gov/public/digitallibrary/smof/cos/bakerjames/box-011/40-028-6914303-011-011-2016.pdf"
+      ]
+    },
+    {
+      "id": "george-h-w-bush",
+      "name": "George H. W. Bush",
+      "number": "41st President",
+      "years": "1989-1993",
+      "party": "Republican",
+      "wives": [
+        [
+          "Barbara Pierce",
+          "1945-2018",
+          "First lady, 1989-1993"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "George W.",
+          "43rd U.S. president."
+        ],
+        [
+          "Robin",
+          "Died at age 3."
+        ],
+        [
+          "John \"Jeb\"",
+          "Florida governor."
+        ],
+        [
+          "Neil",
+          "Businessman."
+        ],
+        [
+          "Marvin",
+          "Businessman."
+        ],
+        [
+          "Dorothy \"Doro\"",
+          "Author; philanthropist."
+        ]
+      ],
+      "pets": "Dogs.",
+      "sources": [
+        "https://millercenter.org/president/bush",
+        "https://www.bush41.org/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/"
+      ]
+    },
+    {
+      "id": "bill-clinton",
+      "name": "Bill Clinton",
+      "number": "42nd President",
+      "years": "1993-2001",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Hillary Rodham",
+          "1975-present",
+          "First lady, 1993-2001"
+        ]
+      ],
+      "religion": [
+        [
+          "Bill",
+          "Baptist."
+        ],
+        [
+          "Hillary",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Chelsea Victoria",
+          "Nonprofit leader; author."
+        ]
+      ],
+      "pets": "Dog and cat.",
+      "sources": [
+        "https://millercenter.org/president/clinton",
+        "https://www.clintonfoundation.org/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://www.umc.org/content/many-us-presidents-have-methodist-ties",
+        "https://www.clintonfoundation.org/wp-content/uploads/2023/05/2022_AR.pdf"
+      ]
+    },
+    {
+      "id": "george-w-bush",
+      "name": "George W. Bush",
+      "number": "43rd President",
+      "years": "2001-2009",
+      "party": "Republican",
+      "wives": [
+        [
+          "Laura Welch",
+          "1977-present",
+          "First lady, 2001-2009"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Methodist."
+        ]
+      ],
+      "children": [
+        [
+          "Barbara Pierce",
+          "Global-health nonprofit founder."
+        ],
+        [
+          "Jenna Welch",
+          "Author; television host."
+        ]
+      ],
+      "pets": "Dogs and cat.",
+      "sources": [
+        "https://millercenter.org/president/gwbush",
+        "https://www.georgewbushlibrary.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://ghcorps.org/board-member/barbara-bush/",
+        "https://www.bushcenter.org/about-us/the-bush-family/jenna-hager",
+        "https://www.umc.org/content/many-us-presidents-have-methodist-ties"
+      ]
+    },
+    {
+      "id": "barack-obama",
+      "name": "Barack Obama",
+      "number": "44th President",
+      "years": "2009-2017",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Michelle Robinson",
+          "1992-present",
+          "First lady, 2009-2017"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Protestant Christian."
+        ]
+      ],
+      "children": [
+        [
+          "Malia Ann",
+          "Filmmaker; screenwriter."
+        ],
+        [
+          "Natasha \"Sasha\"",
+          "USC sociology graduate."
+        ]
+      ],
+      "pets": "Dogs.",
+      "sources": [
+        "https://millercenter.org/president/obama",
+        "https://www.obama.org/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://festivalplayer.sundance.org/sundance-film-festival-2024/play/657630333bc3f00032785b6a/656ba74abb4c9d0057b1df45",
+        "https://www.latimes.com/california/story/2023-05-12/obama-family-attends-sasha-usc-graduation"
+      ]
+    },
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "number": "45th & 47th President",
+      "years": "2017-2021; 2025-present",
+      "party": "Republican",
+      "wives": [
+        [
+          "Ivana Zelnickova",
+          "1977-1992",
+          "Mother of Donald Jr., Ivanka and Eric"
+        ],
+        [
+          "Marla Maples",
+          "1993-1999",
+          "Mother of Tiffany"
+        ],
+        [
+          "Melania Knauss",
+          "2005-present",
+          "First lady, 2017-2021 and since 2025"
+        ]
+      ],
+      "religion": [
+        [
+          "Donald",
+          "Nondenominational Christian."
+        ],
+        [
+          "Melania",
+          "Roman Catholic."
+        ]
+      ],
+      "children": [
+        [
+          "Donald Jr.",
+          "Businessman."
+        ],
+        [
+          "Ivanka",
+          "Businesswoman; former White House adviser."
+        ],
+        [
+          "Eric",
+          "Businessman."
+        ],
+        [
+          "Tiffany",
+          "Law graduate."
+        ],
+        [
+          "Barron",
+          "University student."
+        ]
+      ],
+      "pets": "No White House pets documented.",
+      "sources": [
+        "https://millercenter.org/president/trump",
+        "https://www.whitehouse.gov/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-1/",
+        "https://www.osvnews.com/trump-marks-feast-of-immaculate-conception-a-day-special-to-our-catholic-citizens/"
+      ]
+    },
+    {
+      "id": "joe-biden",
+      "name": "Joe Biden",
+      "number": "46th President",
+      "years": "2021-2025",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Neilia Hunter",
+          "1966-1972",
+          "Mother of Beau, Hunter and Naomi"
+        ],
+        [
+          "Jill Jacobs",
+          "1977-present",
+          "First lady, 2021-2025"
+        ]
+      ],
+      "religion": [
+        [
+          "Joe",
+          "Roman Catholic."
+        ],
+        [
+          "Jill",
+          "Presbyterian background."
+        ]
+      ],
+      "children": [
+        [
+          "Joseph \"Beau\"",
+          "Army officer; Delaware attorney general."
+        ],
+        [
+          "Robert Hunter",
+          "Lawyer; businessman; artist."
+        ],
+        [
+          "Naomi",
+          "Died at age 1."
+        ],
+        [
+          "Ashley Blazer",
+          "Social worker."
+        ]
+      ],
+      "pets": "Dogs and cat.",
+      "sources": [
+        "https://millercenter.org/president/biden",
+        "https://bidenwhitehouse.archives.gov/",
+        "https://baptistnews.com/article/jill-bidens-renewed-faith-could-light-the-way/"
+      ]
+    }
+  ]
+}
