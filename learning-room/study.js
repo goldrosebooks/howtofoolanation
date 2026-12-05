@@ -217,6 +217,12 @@ async function startRoom() {
             button.addEventListener('click', () => step(delta));
         }
         listenForSwipe(panel.image, step);
+        const shortcut = element.querySelector('.study-lincoln');
+        const lincolnKey = deck.unit === 'president' ? 'abraham-lincoln' : '1860';
+        shortcut?.addEventListener('click', () => {
+            const index = panel.cards?.findIndex(card => card.year === lincolnKey);
+            if (index >= 0) turnTo(panel, index);
+        });
         panel.match.addEventListener('click', () => matchOthers(panel));
         element.querySelector('.study-retry').addEventListener('click', () => loadPanel(panel));
         open.set(id, panel);
@@ -241,6 +247,8 @@ async function startRoom() {
             const cards = await deck.data;
             if (open.get(deck.id) !== panel) return;
             panel.cards = cards;
+            const shortcut = element.querySelector('.study-lincoln');
+            if (shortcut) shortcut.hidden = !cards.some(card => card.year === (deck.unit === 'president' ? 'abraham-lincoln' : '1860'));
             panel.picker.replaceChildren(...cards.map(card => new Option(card.label, card.year)));
             const index = cards.findIndex(card => card.year === panel.year);
             drawCard(panel, Math.max(0, index));

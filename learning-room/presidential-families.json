@@ -1,8 +1,833 @@
 {
   "title": "Presidents at Home",
   "updated": "2026-12-04",
-  "scope": "31 individual presidents, from James Buchanan onward. Nonconsecutive terms share one card.",
+  "scope": "45 individual presidents from George Washington onward. Nonconsecutive terms share one card.",
   "cards": [
+    {
+      "id": "george-washington",
+      "name": "George Washington",
+      "number": "1st President",
+      "years": "1789-1797",
+      "party": "No party",
+      "wives": [
+        [
+          "Martha Dandridge Custis",
+          "1759-1799",
+          "First lady, 1789-1797"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Anglican, later Episcopalian."
+        ]
+      ],
+      "children_label": "0 by birth, 2 stepchildren",
+      "children": [
+        [
+          "John Parke Custis",
+          "Virginia legislator."
+        ],
+        [
+          "Martha Parke Custis",
+          "Died at 17."
+        ]
+      ],
+      "family_note": "Martha’s older children, Daniel and Frances, died before the marriage. The Washingtons later raised two of John’s children.",
+      "pets": "Horses and a family parrot. Washington lived in New York and Philadelphia, before the White House opened.",
+      "sources": [
+        "https://www.mountvernon.org/george-washington/family",
+        "https://www.mountvernon.org/george-washington/family/did-george-washington-have-kids",
+        "https://www.mountvernon.org/george-washington/religion/religious-practices-of-the-washington-family",
+        "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/john-parke-custis",
+        "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/prescott-horse",
+        "https://edit.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/birds"
+      ]
+    },
+    {
+      "id": "john-adams",
+      "name": "John Adams",
+      "number": "2nd President",
+      "years": "1797-1801",
+      "party": "Federalist",
+      "wives": [
+        [
+          "Abigail Smith",
+          "1764-1818",
+          "First lady, 1797-1801"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Unitarians in the New England Congregational tradition."
+        ]
+      ],
+      "children": [
+        [
+          "Abigail “Nabby”",
+          "Kept diaries of life in Europe."
+        ],
+        [
+          "John Quincy",
+          "Diplomat and sixth U.S. president."
+        ],
+        [
+          "Susanna",
+          "Died at age 1."
+        ],
+        [
+          "Charles",
+          "New York lawyer."
+        ],
+        [
+          "Thomas Boylston",
+          "Lawyer and Massachusetts judge."
+        ],
+        [
+          "Elizabeth",
+          "Stillborn in 1777."
+        ]
+      ],
+      "pets": "Dogs.",
+      "sources": [
+        "https://home.nps.gov/adam/learn/historyculture/john-adams-1735-1826.htm",
+        "https://home.nps.gov/adam/learn/historyculture/abigail-nabby-smith.htm",
+        "https://www.pbs.org/wgbh/americanexperience/features/adams-children/",
+        "https://www.uudb.org/adams-abigail/",
+        "https://www.clintonlibrary.gov/museum/socks-buddy-and-history-presidential-pets"
+      ]
+    },
+    {
+      "id": "thomas-jefferson",
+      "name": "Thomas Jefferson",
+      "number": "3rd President",
+      "years": "1801-1809",
+      "party": "Democratic-Republican",
+      "wives": [
+        [
+          "Martha Wayles Skelton",
+          "1772-1782",
+          "Died before his presidency"
+        ]
+      ],
+      "religion": [
+        [
+          "Thomas",
+          "Raised Anglican. Held Unitarian views."
+        ],
+        [
+          "Martha",
+          "Anglican."
+        ]
+      ],
+      "children_label": "12",
+      "family_note": "Six with Martha. Monticello identifies Jefferson as the father of six children with Sally Hemings, whom he enslaved.",
+      "children_groups": [
+        {
+          "label": "With Martha Wayles",
+          "start": 0,
+          "count": 6
+        },
+        {
+          "label": "With Sally Hemings",
+          "start": 6,
+          "count": 6
+        }
+      ],
+      "children": [
+        [
+          "Martha",
+          "Managed Monticello’s household."
+        ],
+        [
+          "Jane Randolph",
+          "Died in infancy."
+        ],
+        [
+          "Unnamed son",
+          "Died in infancy."
+        ],
+        [
+          "Mary (Maria)",
+          "Raised a family in Virginia."
+        ],
+        [
+          "Lucy Elizabeth (1780)",
+          "Died in infancy."
+        ],
+        [
+          "Lucy Elizabeth (1782)",
+          "Died at 2."
+        ],
+        [
+          "Harriet (1795)",
+          "Died in childhood."
+        ],
+        [
+          "Beverly",
+          "Carpenter and violinist."
+        ],
+        [
+          "Unnamed daughter",
+          "Died in infancy."
+        ],
+        [
+          "Harriet (1801)",
+          "Wool spinner."
+        ],
+        [
+          "Madison",
+          "Carpenter."
+        ],
+        [
+          "Eston",
+          "Carpenter and bandleader."
+        ]
+      ],
+      "pets": "Mockingbirds and sheep. Two grizzly cubs stayed briefly.",
+      "sources": [
+        "https://tjrs.monticello.org/letter/44",
+        "https://www.monticello.org/slavery/jefferson-and-sally-hemings/a-brief-account",
+        "https://www.monticello.org/encyclopedia/martha-wayles-skelton-jefferson",
+        "https://www.monticello.org/encyclopedia/jeffersons-religious-beliefs",
+        "https://era.ed.ac.uk/bitstream/handle/1842/44074/BatesCJA_2025.pdf?isAllowed=y&sequence=1#page=78",
+        "https://www.monticello.org/encyclopedia/martha-jefferson-randolph",
+        "https://www.monticello.org/encyclopedia/maria-jefferson-eppes",
+        "https://www.monticello.org/slavery/jefferson-and-sally-hemings/jefferson-hemings-report/appendicies",
+        "https://www.monticello.org/encyclopedia/harriet-hemings",
+        "https://www.monticello.org/encyclopedia/grizzly-bears/",
+        "https://www.monticello.org/encyclopedia/mockingbirds",
+        "https://www.monticello.org/stories/tjs-ill-tempered-goat"
+      ]
+    },
+    {
+      "id": "james-madison",
+      "name": "James Madison",
+      "number": "4th President",
+      "years": "1809-1817",
+      "party": "Democratic-Republican",
+      "wives": [
+        [
+          "Dolley Payne Todd",
+          "1794-1836",
+          "First lady, 1809-1817"
+        ]
+      ],
+      "religion": [
+        [
+          "James",
+          "Episcopalian background."
+        ],
+        [
+          "Dolley",
+          "Raised Quaker, later Episcopalian."
+        ]
+      ],
+      "children_label": "0 by birth, 1 stepson",
+      "children": [
+        [
+          "John Payne Todd",
+          "Traveled to Europe with the U.S. peace delegation during the War of 1812."
+        ]
+      ],
+      "family_note": "Dolley’s younger son, William Temple Todd, died in infancy before the marriage.",
+      "pets": "A macaw, a kind of parrot.",
+      "sources": [
+        "https://www.montpelier.org/learn/the-life-of-james-madison/",
+        "https://www.nps.gov/people/dolley-madison.htm",
+        "https://georgewbush-whitehouse.archives.gov/history/firstladies/text/dm4.html",
+        "https://www.montpelier.org/wp-content/uploads/2024/11/WeThePeople_Fall2013_LORES.pdf#page=13",
+        "https://www.nps.gov/parkhistory/online_books/inde/jenkins_house.pdf",
+        "https://www.montpelier.org/parroting-historical-research/"
+      ]
+    },
+    {
+      "id": "james-monroe",
+      "name": "James Monroe",
+      "number": "5th President",
+      "years": "1817-1825",
+      "party": "Democratic-Republican",
+      "wives": [
+        [
+          "Elizabeth Kortright",
+          "1786-1830",
+          "First lady, 1817-1825"
+        ]
+      ],
+      "religion": [
+        [
+          "James",
+          "Raised Anglican. His personal beliefs are uncertain."
+        ],
+        [
+          "Elizabeth",
+          "Dutch Reformed upbringing. Married in an Episcopal ceremony."
+        ]
+      ],
+      "children": [
+        [
+          "Eliza Kortright",
+          "White House hostess when her mother was ill."
+        ],
+        [
+          "James Spence",
+          "Died in early childhood."
+        ],
+        [
+          "Maria Hester",
+          "Cared for her father in her New York home."
+        ]
+      ],
+      "pets": "No pets documented at the White House. The family had a spaniel before his presidency.",
+      "sources": [
+        "https://millercenter.org/president/monroe/family-life",
+        "https://academics.umw.edu/jamesmonroepapers/biography/elizabeth-kortright-monroe/",
+        "https://academics.umw.edu/jamesmonroepapers/biography/maria-hester-monroe-gouverneur/",
+        "https://www.presidency.ucsb.edu/people/president/james-monroe",
+        "https://registers.trinitywallstreet.org/registers/display_detail.php?id=556&sacr=marriage",
+        "https://www.douglashistory.co.uk/famgen/getperson.php?personID=I152345&tree=One",
+        "https://academics.umw.edu/jamesmonroepapers/2022/09/02/presidential-pets/",
+        "https://www.pbs.org/wgbh/americanexperience/features/godinamerica-white-house/"
+      ]
+    },
+    {
+      "id": "john-quincy-adams",
+      "name": "John Quincy Adams",
+      "number": "6th President",
+      "years": "1825-1829",
+      "party": "Democratic-Republican",
+      "wives": [
+        [
+          "Louisa Catherine Johnson",
+          "1797-1848",
+          "First lady, 1825-1829"
+        ]
+      ],
+      "religion": [
+        [
+          "John Quincy",
+          "Unitarian."
+        ],
+        [
+          "Louisa",
+          "Anglican upbringing. Later Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "George Washington",
+          "Lawyer and Massachusetts legislator."
+        ],
+        [
+          "John II",
+          "Presidential secretary and mill manager."
+        ],
+        [
+          "Unnamed son",
+          "Died at birth in 1806."
+        ],
+        [
+          "Charles Francis",
+          "Congressman and U.S. diplomat."
+        ],
+        [
+          "Louisa Catherine",
+          "Died at age one in Russia."
+        ]
+      ],
+      "pets": "Silkworms.",
+      "sources": [
+        "https://www.primarysourcecoop.org/jqa/people/",
+        "https://rotunda.upress.virginia.edu/founders/default.xqy?keys=FOEA-print-03-03-02-1503",
+        "https://millercenter.org/president/jqadams/family-life",
+        "https://static.c-spanvideo.org/firstLadies/Transcript/7.pdf",
+        "https://irma.nps.gov/DataStore/FileSource/Get/2188093?filename=prpa_clr%5B1%5D.pdf"
+      ]
+    },
+    {
+      "id": "andrew-jackson",
+      "name": "Andrew Jackson",
+      "number": "7th President",
+      "years": "1829-1837",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Rachel Donelson Robards",
+          "1794-1828",
+          "First ceremony about 1791. Died before he took office."
+        ]
+      ],
+      "religion": [
+        [
+          "Rachel",
+          "Presbyterian."
+        ],
+        [
+          "Andrew",
+          "Joined the Presbyterian Church after office."
+        ]
+      ],
+      "children_label": "0 biological children",
+      "children": [
+        [
+          "Andrew Jr.",
+          "Adopted son. Managed the Hermitage plantation."
+        ],
+        [
+          "Lyncoya",
+          "Muscogee boy raised in the household. Trained as a saddler."
+        ],
+        [
+          "Andrew Jackson Donelson",
+          "Nephew and ward. Became Jackson’s secretary."
+        ]
+      ],
+      "family_note": "The Jacksons also served as guardians for several other children.",
+      "pets": "Horses.",
+      "sources": [
+        "https://www.loc.gov/static/collections/andrew-jackson-papers/articles-and-essays/andrew-jackson-family-history/",
+        "https://www.loc.gov/collections/andrew-jackson-papers/articles-and-essays/andrew-jackson-timeline-1767-1845/family-life-the-law-business-and-politics-1767-1811/",
+        "https://www.nps.gov/people/lyncoya.htm",
+        "https://discoverulsterscots.com/sites/default/files/documents/2021-01/Andrew%20Jackson.pdf",
+        "https://www.whitehousehistory.org/galleries/presidential-pastimes"
+      ]
+    },
+    {
+      "id": "martin-van-buren",
+      "name": "Martin Van Buren",
+      "number": "8th President",
+      "years": "1837-1841",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Hannah Hoes",
+          "1807-1819",
+          "Died before he took office."
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Dutch Reformed."
+        ]
+      ],
+      "children": [
+        [
+          "Abraham",
+          "U.S. Army officer."
+        ],
+        [
+          "John",
+          "New York attorney general."
+        ],
+        [
+          "Martin Jr.",
+          "His father’s secretary."
+        ],
+        [
+          "Winfield Scott",
+          "Died in infancy."
+        ],
+        [
+          "Smith Thompson",
+          "Lawyer."
+        ]
+      ],
+      "pets": "No family pet confirmed at the White House.",
+      "sources": [
+        "https://www.nps.gov/mava/learn/historyculture/the-van-buren-boys.htm",
+        "https://millercenter.org/president/vanburen",
+        "https://millercenter.org/president/vanburen/family-life",
+        "https://www.whitehousehistory.org/bios/hannah-van-buren",
+        "https://www.washingtonpost.com/history/2021/02/17/white-house-cats-biden-socks/"
+      ]
+    },
+    {
+      "id": "william-henry-harrison",
+      "name": "William Henry Harrison",
+      "number": "9th President",
+      "years": "1841",
+      "party": "Whig",
+      "wives": [
+        [
+          "Anna Tuthill Symmes",
+          "1795-1841",
+          "First lady in 1841. She stayed in Ohio."
+        ]
+      ],
+      "religion": [
+        [
+          "William",
+          "Raised Episcopalian."
+        ],
+        [
+          "Anna",
+          "Presbyterian."
+        ]
+      ],
+      "children_label": "10 with Anna",
+      "children": [
+        [
+          "Elizabeth Bassett",
+          "Lived in Ohio."
+        ],
+        [
+          "John Cleves Symmes",
+          "Federal receiver in Indiana."
+        ],
+        [
+          "Lucy Singleton",
+          "Died at 25."
+        ],
+        [
+          "William Henry Jr.",
+          "Ohio farmer."
+        ],
+        [
+          "John Scott",
+          "Congressman, father of President Benjamin Harrison."
+        ],
+        [
+          "Benjamin",
+          "Physician."
+        ],
+        [
+          "Mary Symmes",
+          "Mother of six."
+        ],
+        [
+          "Carter Bassett",
+          "Ohio lawyer."
+        ],
+        [
+          "Anna Tuthill",
+          "Helped document the family’s history."
+        ],
+        [
+          "James Findlay",
+          "Died in early childhood."
+        ]
+      ],
+      "pets": "Cow and goat.",
+      "sources": [
+        "https://www.loc.gov/collections/william-henry-harrison-papers/articles-and-essays/timeline/",
+        "https://bhpsite.org/wp-content/uploads/William-Henry-Harrison.pdf",
+        "https://www.seekingmyroots.com/members/files/G006481.pdf",
+        "https://www.whitehousehistory.org/bios/anna-harrison",
+        "https://images.indianahistory.org/digital/api/collection/p16797coll39/id/279/download",
+        "https://www.pbs.org/wgbh/pages/frontline/godinamerica/god-in-the-white-house/",
+        "https://www.presidentialpetmuseum.com/whitehousepets-4/"
+      ]
+    },
+    {
+      "id": "john-tyler",
+      "name": "John Tyler",
+      "number": "10th President",
+      "years": "1841-1845",
+      "party": "Whig, then unaffiliated",
+      "wives": [
+        [
+          "Letitia Christian",
+          "1813-1842",
+          "First lady, 1841-1842"
+        ],
+        [
+          "Julia Gardiner",
+          "1844-1862",
+          "First lady, 1844-1845"
+        ]
+      ],
+      "religion": [
+        [
+          "John and Letitia",
+          "Episcopalian."
+        ],
+        [
+          "Julia",
+          "Later became Catholic."
+        ]
+      ],
+      "children_label": "15 with his wives",
+      "children_groups": [
+        {
+          "label": "With Letitia",
+          "start": 0,
+          "count": 8
+        },
+        {
+          "label": "With Julia",
+          "start": 8,
+          "count": 7
+        }
+      ],
+      "children": [
+        [
+          "Mary",
+          "Mother of four."
+        ],
+        [
+          "Robert",
+          "Confederate treasury register."
+        ],
+        [
+          "John Jr.",
+          "Presidential secretary."
+        ],
+        [
+          "Letitia",
+          "Founded a girls’ school."
+        ],
+        [
+          "Elizabeth",
+          "Died at 26."
+        ],
+        [
+          "Anne Contesse",
+          "Died in infancy."
+        ],
+        [
+          "Alice",
+          "Died at 27."
+        ],
+        [
+          "Tazewell",
+          "Physician."
+        ],
+        [
+          "David Gardiner",
+          "Congressman and judge."
+        ],
+        [
+          "John Alexander",
+          "Mining engineer."
+        ],
+        [
+          "Julia Gardiner",
+          "Studied in Nova Scotia."
+        ],
+        [
+          "Lachlan",
+          "Physician."
+        ],
+        [
+          "Lyon Gardiner",
+          "William & Mary president."
+        ],
+        [
+          "Robert Fitzwalter",
+          "Virginia farmer."
+        ],
+        [
+          "Margaret Pearl",
+          "Organized community events."
+        ]
+      ],
+      "pets": "Dog, canary and horse.",
+      "sources": [
+        "https://www.loc.gov/collections/john-tyler-papers/articles-and-essays/timeline/",
+        "https://history.house.virginia.gov/members/1777",
+        "https://scrcguides.libraries.wm.edu/repositories/2/resources/9127",
+        "https://static.c-span.org/firstLadies/Transcript/12.pdf",
+        "https://www.cyberlibrary.org/en/books/the-ladies-of-the-white-house-or-in-the-home-of-the-presidents-51a21ddb/chapters/27/",
+        "https://www.victorianvilla.com/sims-mitchell/local/semple/lt/01/",
+        "https://dspace.sunyconnect.suny.edu/server/api/core/bitstreams/2b141ba0-b7cf-4937-a5dd-53433a17bc20/content#page=28",
+        "https://static1.squarespace.com/static/607c6cbb1ed9a635979e26b2/t/657214c0438fd1452973e5b1/1701975233383/linc-letter-12-23.pdf#page=8",
+        "https://www.presidentialpetmuseum.com/whitehousepets-4/"
+      ]
+    },
+    {
+      "id": "james-k-polk",
+      "name": "James K. Polk",
+      "number": "11th President",
+      "years": "1845-1849",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Sarah Childress",
+          "1824-1849",
+          "First lady, 1845-1849"
+        ]
+      ],
+      "religion": [
+        [
+          "James",
+          "Raised Presbyterian. Baptized Methodist after office."
+        ],
+        [
+          "Sarah",
+          "Presbyterian."
+        ]
+      ],
+      "children_label": "0; raised a nephew",
+      "children": [
+        [
+          "Marshall Tate Polk",
+          "Their nephew became Tennessee state treasurer."
+        ]
+      ],
+      "pets": "No White House pets documented.",
+      "sources": [
+        "https://www.whitehousehistory.org/bios/james-polk",
+        "https://trumpwhitehouse.archives.gov/about-the-white-house/first-ladies/sarah-childress-polk/",
+        "https://millercenter.org/president/polk/family-life",
+        "https://treasury.tn.gov/Explore-Treasury/Meet-Treasurer-Lillard/History-of-TN-Treasurers/ProfileMarshall-T-Polk",
+        "https://www.presidentialpetmuseum.com/james-k-polk-no-white-house-pets/"
+      ]
+    },
+    {
+      "id": "zachary-taylor",
+      "name": "Zachary Taylor",
+      "number": "12th President",
+      "years": "1849-1850",
+      "party": "Whig",
+      "wives": [
+        [
+          "Margaret Mackall Smith",
+          "1810-1850",
+          "First lady, 1849-1850"
+        ]
+      ],
+      "religion": [
+        [
+          "Both",
+          "Episcopalian."
+        ]
+      ],
+      "children": [
+        [
+          "Ann Margaret",
+          "Raised a family at Fort Snelling."
+        ],
+        [
+          "Sarah Knox",
+          "Died of malaria at 21."
+        ],
+        [
+          "Octavia Pannill",
+          "Died in early childhood."
+        ],
+        [
+          "Margaret Smith",
+          "Died as a young child."
+        ],
+        [
+          "Mary Elizabeth",
+          "White House hostess."
+        ],
+        [
+          "Richard",
+          "Confederate general and memoirist."
+        ]
+      ],
+      "pets": "Horse and pony.",
+      "sources": [
+        "https://millercenter.org/president/taylor",
+        "https://www.whitehousehistory.org/bios/margaret-taylor",
+        "https://storage.googleapis.com/mnhs-org-support/mn_history_articles/30/v30i02p097-110.pdf",
+        "https://www.nps.gov/vick/learn/historyculture/richard-taylor.htm",
+        "https://www.gutenberg.org/files/23747/23747-h/23747-h.htm",
+        "https://www.whitehousehistory.org/presidents-on-horseback",
+        "https://www.presidentialpetmuseum.com/pets/apollo-zachary-taylor-pony/"
+      ]
+    },
+    {
+      "id": "millard-fillmore",
+      "name": "Millard Fillmore",
+      "number": "13th President",
+      "years": "1850-1853",
+      "party": "Whig",
+      "wives": [
+        [
+          "Abigail Powers",
+          "1826-1853",
+          "First lady, 1850-1853"
+        ],
+        [
+          "Caroline Carmichael",
+          "1858-1874",
+          "Widowed name McIntosh. Married after his presidency"
+        ]
+      ],
+      "religion": [
+        [
+          "Millard and Abigail",
+          "Unitarian. Abigail grew up Baptist."
+        ],
+        [
+          "Caroline",
+          "Attended a Unitarian church in Buffalo."
+        ]
+      ],
+      "children": [
+        [
+          "Millard Powers",
+          "Lawyer and his father’s secretary."
+        ],
+        [
+          "Mary Abigail",
+          "Teacher and White House hostess."
+        ]
+      ],
+      "pets": "Two ponies are reported.",
+      "sources": [
+        "https://www.loc.gov/collections/millard-fillmore-papers/articles-and-essays/timeline/",
+        "https://millercenter.org/president/fillmore",
+        "https://static.c-spanvideo.org/firstLadies/Transcript/13.pdf",
+        "https://buffaloah.com/h/fagant/linc.html",
+        "https://www.buffaloah.com/h/mf/chron/index.html",
+        "https://www.whitehousehistory.org/bios/mary-abigail-fillmore",
+        "https://npshistory.com/publications/interpretation/junior-ranger/hofr.pdf"
+      ]
+    },
+    {
+      "id": "franklin-pierce",
+      "name": "Franklin Pierce",
+      "number": "14th President",
+      "years": "1853-1857",
+      "party": "Democrat",
+      "wives": [
+        [
+          "Jane Means Appleton",
+          "1834-1863",
+          "First lady, 1853-1857"
+        ]
+      ],
+      "religion": [
+        [
+          "Franklin",
+          "Joined the Episcopal Church after office."
+        ],
+        [
+          "Jane",
+          "Raised Congregationalist."
+        ]
+      ],
+      "children": [
+        [
+          "Franklin Jr.",
+          "Died as a newborn."
+        ],
+        [
+          "Frank Robert",
+          "Died at age 4."
+        ],
+        [
+          "Benjamin",
+          "Died at 11 in a train wreck before the inauguration."
+        ]
+      ],
+      "pets": "A Japanese spaniel was given to the secretary of war.",
+      "sources": [
+        "https://millercenter.org/president/pierce",
+        "https://millercenter.org/president/pierce/family-life",
+        "https://www.nhhistory.org/collections/item/950561/Pierce-Jane-Means-Appleton-1806-1863",
+        "https://www.nhhistory.org/NHHS/files/d7/d72bd688-c46e-48dc-908c-722c6193fbbd.pdf",
+        "https://www.whitehousehistory.org/bios/jane-pierce",
+        "https://www.whitehousehistory.org/white-house-pets",
+        "https://www.pbs.org/godinamerica/god-in-the-white-house/"
+      ]
+    },
     {
       "id": "james-buchanan",
       "name": "James Buchanan",
