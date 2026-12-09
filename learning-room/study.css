@@ -88,3 +88,33 @@
     .study-choice { gap: .65rem; }
     .study-image { width: 100%; }
 }
+
+.study-word-card {
+    padding: clamp(1rem, 4vw, 1.7rem);
+    border: 1px solid #2b4053;
+    border-radius: .75rem;
+    background: #0b1927;
+    color: #f8fafc;
+    overflow-wrap: anywhere;
+    touch-action: pan-y pinch-zoom;
+}
+.study-word-card h3 {
+    margin: 0 0 .9rem;
+    padding-bottom: .65rem;
+    border-bottom: 1px solid #d1a84c;
+    font-size: clamp(1.65rem, 5vw, 2.35rem);
+    line-height: 1.15;
+}
+.study-word-card p {
+    margin: 0;
+    padding: .85rem 1rem;
+    border: 1px solid #30495e;
+    border-inline-start: 3px solid #e7b750;
+    border-radius: .5rem;
+    background: #132638;
+    color: #edf3f8;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+
+[data-word-list] > div + div { margin-top: 1rem; }

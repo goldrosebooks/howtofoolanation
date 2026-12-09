@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Learning Room | How to Fool a Nation</title>
-    <meta name="description" content="Explore the presidential card decks and play the Powhatan episode quiz.">
+    <meta name="description" content="Explore presidential card decks, look up words, and play the Powhatan episode quiz.">
     <link rel="canonical" href="https://www.howtofoolanation.com/learning-room/">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
     <link rel="stylesheet" href="learning.css">
-    <link rel="stylesheet" href="study.css">
-    <script type="module" src="study.js?v=early1860"></script>
+    <link rel="stylesheet" href="study.css?v=words1">
+    <script type="module" src="study.js?v=words1"></script>
     <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
 </head>
 <body class="lr-page">
@@ -23,7 +23,7 @@
 <section class="lr-room" id="learning-room" aria-labelledby="learning-title">
     <div class="lr-room-inner">
         <h1 class="lr-room-title" id="learning-title">Learning Room</h1>
-        <p class="lr-room-intro">Explore presidential elections, careers, family life and Congress, or test yourself on a full episode of Let’s Party with Callan and Shane.</p>
+        <p class="lr-room-intro">Explore presidential history, look up words, or test yourself on an episode of Let’s Party with Callan and Shane.</p>
         <div class="lr-decks">
             <a class="lr-tile" href="elections.html" aria-labelledby="tile-election" aria-describedby="description-election">
                 <img src="election-cover.webp" alt="" width="360" height="640" loading="lazy" decoding="async">
@@ -60,6 +60,13 @@
                     <span class="lr-open">Take the quiz</span>
                 </div>
             </a>
+            <a class="lr-tile" data-card-unit="word" href="words.html" aria-labelledby="tile-words" aria-describedby="description-words">
+                <img src="words-cover.png" alt="" width="360" height="640" loading="lazy" decoding="async">
+                <div><h2 id="tile-words">Words</h2>
+                    <p id="description-words">Explore the meanings of everyday words and terms from history.</p>
+                    <span class="lr-open">Open deck</span>
+                </div>
+            </a>
         </div>
         <p class="lr-note">More tiles coming soon.</p>
     </div>
@@ -70,7 +77,7 @@
             <h1 class="lr-room-title" id="study-title">Learning Room</h1>
             <button type="button" class="study-text-button study-open-all">Open all decks</button>
         </header>
-        <p id="study-tip" class="study-tip">Open a deck to study it, or open several to compare. Swipe left or right to turn a presidential card, or tap an answer in the quiz.</p>
+        <p id="study-tip" class="study-tip">Open a deck to study it, or open several to compare. Swipe left or right to turn a card, or tap an answer in the quiz.</p>
         <details class="study-chooser" open>
             <summary>Choose decks <span class="study-selection-count"></span></summary>
             <div class="study-deck-list" role="group" aria-label="Choose open decks"></div>
@@ -95,6 +102,10 @@
             <figure class="study-card">
                 <img class="study-image" alt="" width="1080" height="1920" loading="lazy" decoding="async" draggable="false" tabindex="0" aria-describedby="study-tip">
             </figure>
+            <div class="study-word-card" tabindex="0" aria-describedby="study-tip" hidden>
+                <h3></h3>
+                <p></p>
+            </div>
             <div class="study-controls">
                 <button type="button" class="study-prev">Previous</button>
                 <select class="study-year"></select>
