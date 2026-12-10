@@ -98,6 +98,8 @@ async function startRoom() {
         description.className = 'study-choice-desc';
         description.textContent = tile.querySelector('p')?.textContent || '';
         label.append(description);
+        const action = tile.querySelector('.lr-open');
+        if (action) label.append(action.cloneNode(true));
         const mark = document.createElement('span');
         mark.className = 'study-choice-mark';
         mark.setAttribute('aria-hidden', 'true');
