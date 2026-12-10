@@ -48,6 +48,17 @@
 .study-panel:has(.study-president-frame):only-child { width: min(100%, 38rem); }
 .study-quiz-frame { display: block; width: 100%; height: 32rem; border: 0; }
 .study-panel-heading { gap: .4rem; margin: -.2rem 0 .55rem; }
+.study-panel-heading:has(.study-word-count) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+.study-word-count {
+    color: var(--lr-gold);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.study-word-count + .study-close { justify-self: end; }
 .study-panel h2 { font: 700 clamp(1.15rem, 2.1vw, 1.55rem)/1.2 'Playfair Display', Georgia, serif; margin: 0; }
 .study-close {
     flex: none; height: 2.75rem; width: 2.75rem; border: 1px solid transparent; border-radius: .45rem;

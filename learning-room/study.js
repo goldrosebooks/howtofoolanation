@@ -227,6 +227,10 @@ async function startRoom() {
         const pickerLabels = {word: 'Choose a word in ', president: 'Choose a president in ', year: 'Jump to year in '};
         panel.picker.setAttribute('aria-label', pickerLabels[deck.unit] + deck.name);
         if (isWordDeck) {
+            panel.wordCount = document.createElement('span');
+            panel.wordCount.className = 'study-word-count';
+            panel.wordCount.setAttribute('aria-hidden', 'true');
+            closeButton.before(panel.wordCount);
             wordCard.hidden = false;
             image.closest('figure').hidden = true;
             element.querySelector('.study-tools').hidden = true;
@@ -294,6 +298,7 @@ async function startRoom() {
         element.querySelector('.study-next').disabled = index === cards.length - 1;
         element.querySelector('.study-card-status').textContent = card.label + ', card ' + (index + 1) + ' of ' + cards.length;
         if (deck.unit === 'word') {
+            panel.wordCount.textContent = `${index + 1} / ${cards.length}`;
             panel.wordCard.querySelector('h3').textContent = card.label;
             panel.wordCard.querySelector('p').textContent = card.definition;
             return;
