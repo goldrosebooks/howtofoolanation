@@ -173,7 +173,7 @@
                     <a href="https://www.youtube.com/@howtofoolanation" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center gap-2 self-start justify-self-start rounded-xl bg-amber-500 px-5 py-2.5 text-sm font-semibold text-stone-950 hover:bg-amber-400 md:col-start-1 md:row-start-2"><i class="fa-brands fa-youtube" aria-hidden="true"></i>Visit the YouTube channel</a>
                 </div>
                 <!-- Red borders mark episodes with a live YouTube video. -->
-                <div role="group" aria-label="Season One episode previews" class="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-5 lg:gap-x-6">
+                <div role="group" aria-label="Season One episode previews" class="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 lg:grid-cols-4 lg:gap-x-6">
                     <div class="col-span-full min-w-0 lg:col-span-2">
                         <a href="https://www.youtube.com/watch?v=FgR7QHO_jtw" aria-label="Watch the full Powhatan episode on YouTube: This Land Is Whose Land?" class="block min-w-0 rounded-xl hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300">
                             <figure class="min-w-0">
@@ -188,22 +188,67 @@
                         <img src="callan-shane-stanly.webp?v=716d7895" width="720" height="1280" loading="lazy" decoding="async" alt="Callan turns toward Shane with both hands raised as John Carruthers Stanly watches from the guest chair." class="block h-auto w-full rounded-xl shadow-xl outline outline-2 outline-red-600">
                         <figcaption class="mt-3 text-center">
                             <span class="block font-semibold leading-snug text-white">John Carruthers Stanly</span>
-                            <span class="mt-1 block text-sm leading-snug text-stone-300">Black Before the Civil War</span>
-                            <span class="mt-1 flex flex-wrap justify-center gap-x-2">
-                                <a href="https://www.youtube.com/shorts/t1-gsnSsDAg" aria-label="Watch John Stanly Part 1 on YouTube" class="inline-flex min-h-11 min-w-11 items-center justify-center whitespace-nowrap rounded px-1.5 text-sm font-semibold text-amber-400 underline underline-offset-4 hover:text-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300">Part 1</a>
-                                <a href="https://www.youtube.com/shorts/KSGD4sqsUHY" aria-label="Watch John Stanly Part 2 on YouTube" class="inline-flex min-h-11 min-w-11 items-center justify-center whitespace-nowrap rounded px-1.5 text-sm font-semibold text-amber-400 underline underline-offset-4 hover:text-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300">Part 2</a>
-                            </span>
+                            <span class="mt-1 block font-bold text-green-400">NOW PLAYING</span>
+                            <ol id="stanly-parts" role="list" aria-label="John Stanly release schedule" class="mx-auto mt-2 w-fit max-w-full space-y-1.5">
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/t1-gsnSsDAg" aria-label="Watch John Stanly Part 1 on YouTube" class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-green-400 hover:text-green-300">Part 1</a>
+                                    <time datetime="2026-12-07T19:00:00-06:00" class="text-sm text-stone-300">Dec. 7</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/KSGD4sqsUHY" aria-label="Watch John Stanly Part 2 on YouTube" class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-green-400 hover:text-green-300">Part 2</a>
+                                    <time datetime="2026-12-08T19:00:00-06:00" class="text-sm text-stone-300">Dec. 8</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/IkMPMgNvvYw" aria-label="Watch John Stanly Part 3 on YouTube" class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-green-400 hover:text-green-300">Part 3</a>
+                                    <time datetime="2026-12-09T19:00:00-06:00" class="text-sm text-stone-300">Dec. 9</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/WGWzs0GL2rM" aria-label="Watch John Stanly Part 4 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 4</a>
+                                    <time datetime="2026-12-10T19:00:00-06:00" class="text-sm text-stone-300">Dec. 10</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/HWfRe3nlWxE" aria-label="Watch John Stanly Part 5 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 5</a>
+                                    <time datetime="2026-12-11T19:00:00-06:00" class="text-sm text-stone-300">Dec. 11</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/b_hPuOn2Lhg" aria-label="Watch John Stanly Part 6 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 6</a>
+                                    <time datetime="2026-12-14T19:00:00-06:00" class="text-sm text-stone-300">Dec. 14</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/dHVuku5yYyU" aria-label="Watch John Stanly Part 7 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 7</a>
+                                    <time datetime="2026-12-15T19:00:00-06:00" class="text-sm text-stone-300">Dec. 15</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/m-QrT0Un3kw" aria-label="Watch John Stanly Part 8 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 8</a>
+                                    <time datetime="2026-12-16T19:00:00-06:00" class="text-sm text-stone-300">Dec. 16</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/PGpRh4UxTHE" aria-label="Watch John Stanly Part 9 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 9</a>
+                                    <time datetime="2026-12-17T19:00:00-06:00" class="text-sm text-stone-300">Dec. 17</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/4ZZvnb-Wuek" aria-label="Watch John Stanly Part 10 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 10</a>
+                                    <time datetime="2026-12-18T19:00:00-06:00" class="text-sm text-stone-300">Dec. 18</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/u7-YvYLJj2I" aria-label="Watch John Stanly Part 11 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 11</a>
+                                    <time datetime="2026-12-21T19:00:00-06:00" class="text-sm text-stone-300">Dec. 21</time>
+                                </li>
+                                <li class="grid grid-cols-[3.5rem_auto] items-baseline gap-x-2 whitespace-nowrap text-left sm:grid-cols-[4rem_auto]">
+                                    <a href="https://www.youtube.com/shorts/CcaPvckNDME" aria-label="Watch John Stanly Part 12 on YouTube" data-scheduled class="rounded text-base font-semibold underline underline-offset-4 sm:text-lg text-yellow-400 hover:text-yellow-300">Part 12</a>
+                                    <time datetime="2026-12-22T19:00:00-06:00" class="text-sm text-stone-300">Dec. 22</time>
+                                </li>
+                            </ol>
                         </figcaption>
                     </figure>
                     <figure class="min-w-0">
                         <p class="mb-2 whitespace-nowrap text-center text-sm font-semibold leading-snug text-amber-400 sm:text-base">Episode 3</p>
                         <img src="callan-shane-franklin.webp?v=4790accc" srcset="callan-shane-franklin.webp?v=4790accc 900w, callan-shane-franklin-full.webp?v=34ea2590 2160w" sizes="(min-width: 1152px) 254px, (min-width: 1024px) calc((100vw - 136px) / 4), (min-width: 640px) calc((100vw - 84px) / 2), calc((100vw - 52px) / 2)" width="900" height="1600" loading="lazy" decoding="async" alt="Benjamin Franklin sits beside Callan and Shane beneath the Breaking Up with Britain sign." class="block h-auto w-full rounded-xl shadow-xl">
-                        <figcaption class="mt-3 text-center"><span class="block font-semibold leading-snug text-white">Benjamin Franklin</span><span class="mt-1 block text-sm leading-snug text-stone-300">Breaking Up with Britain</span></figcaption>
-                    </figure>
-                    <figure class="min-w-0">
-                        <p class="mb-2 whitespace-nowrap text-center text-sm font-semibold leading-snug text-amber-400 sm:text-base">Episode 4</p>
-                        <img src="callan-shane-washington.webp" srcset="callan-shane-washington.webp 900w, callan-shane-washington-full.webp 2160w" sizes="(min-width: 1152px) 254px, (min-width: 1024px) calc((100vw - 136px) / 4), (min-width: 640px) calc((100vw - 84px) / 2), calc((100vw - 52px) / 2)" width="900" height="1600" loading="lazy" decoding="async" alt="George Washington faces Callan and Shane across the angled desk in the Hall of History studio." class="block h-auto w-full rounded-xl shadow-xl">
-                        <figcaption class="mt-3 text-center"><span class="block font-semibold leading-snug text-white">George Washington</span><span class="mt-1 block text-sm leading-snug text-stone-300">From Colony to Country</span></figcaption>
+                        <figcaption class="mt-3 text-center">
+                            <span class="block font-semibold leading-snug text-white">Benjamin Franklin</span>
+                            <span class="mt-1 block text-sm leading-snug text-stone-300">Breaking Up with Britain</span>
+                            <span class="mt-1 block font-semibold text-amber-400">Coming Soon</span>
+                        </figcaption>
                     </figure>
                 </div>
             </div>
@@ -334,6 +379,31 @@
 
             updateSale();
             window.addEventListener('pageshow', updateSale);
+        })();
+    </script>
+    <script>
+        (() => {
+            let releaseTimer;
+            function updatePartLinks() {
+                clearTimeout(releaseTimer);
+                const now = Date.now();
+                let nextRelease = Infinity;
+                for (const link of document.querySelectorAll("#stanly-parts a[data-scheduled]")) {
+                    const release = Date.parse(link.nextElementSibling.dateTime);
+                    if (release <= now) {
+                        link.classList.remove("text-yellow-400", "hover:text-yellow-300");
+                        link.classList.add("text-green-400", "hover:text-green-300");
+                        link.removeAttribute("data-scheduled");
+                    } else {
+                        nextRelease = Math.min(nextRelease, release);
+                    }
+                }
+                if (Number.isFinite(nextRelease)) {
+                    releaseTimer = setTimeout(updatePartLinks, Math.min(nextRelease - now, 86400000));
+                }
+            }
+            updatePartLinks();
+            window.addEventListener("pageshow", updatePartLinks);
         })();
     </script>
 </body>
