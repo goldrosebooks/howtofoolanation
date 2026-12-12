@@ -46,6 +46,36 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="learning-room/learning.css?v=portrait-decks">
     <link rel="stylesheet" href="offers-and-doors/doors.css?v=holiday-holly-2026">
+    <style>
+        .book-feature-grid .book-shopping {
+            grid-template-columns: minmax(0, 1fr);
+            grid-template-areas: "stores" "share";
+        }
+        main > .od-entrance { width: 9.35rem; }
+        @media (max-width: 51.99rem) {
+            .book-feature-grid { grid-template-columns: min(35vw, 11rem) minmax(0, 1fr); }
+            .book-heading { align-self: center; }
+        }
+        @media (44rem <= width < 64rem) {
+            .book-feature-grid:has(.ebook-sale:not([hidden])) {
+                grid-template-columns: 28vw minmax(0, 1fr);
+                grid-template-areas: "cover heading" "shopping shopping";
+                grid-template-rows: auto auto;
+            }
+            .book-heading-row:has(.ebook-sale:not([hidden])) {
+                grid-area: heading;
+                display: grid;
+                align-self: center;
+                gap: 1.5rem;
+            }
+            .book-heading-row:has(.ebook-sale:not([hidden])) .book-heading,
+            .book-heading-row .ebook-sale { grid-area: auto; }
+            .book-heading-row .ebook-sale { width: 100%; }
+            .book-heading-row:has(.ebook-sale:not([hidden])) #book-title {
+                font-size: clamp(2.3rem, 5.5vw, 3rem);
+            }
+        }
+    </style>
     <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
 </head>
 <body class="bg-stone-950 text-stone-200 font-sans antialiased selection:bg-amber-500 selection:text-stone-950">
@@ -93,10 +123,8 @@
                         </div>
                     </aside>
                 </div>
-                <div class="book-cover">
-                    <div class="rounded-xl border border-stone-700/70 bg-stone-900 p-1.5 shadow-2xl sm:rounded-2xl sm:p-3">
-                        <img src="https://m.media-amazon.com/images/I/71OcER6b6XL._SY522_.jpg" alt="How to Fool a Nation by Kate Heidrich, with the red and blue 1964 electoral map on the cover" class="block h-auto w-full rounded-md">
-                    </div>
+                <div class="book-cover self-center">
+                    <img src="how-to-fool-a-nation-reader.webp" width="702" height="1083" fetchpriority="high" alt="A man in glasses turns a page of How to Fool a Nation by Kate Heidrich." class="block h-auto w-full rounded-xl border border-stone-700/70 shadow-2xl sm:rounded-2xl">
                 </div>
                 <div class="book-shopping">
                     <section id="get-the-book" aria-labelledby="formats-heading" class="book-stores scroll-mt-24">
@@ -127,16 +155,6 @@
                             </div>
                         </div>
                     </section>
-                    <aside class="od-entrance" aria-label="Offers and Doors">
-                        <a class="od-entry-link" href="offers-and-doors/" aria-label="Offers and Doors. Tap to explore other sites and stores.">
-                            <span class="od-face">
-                                <span class="od-plaque">Offers<br>&amp; Doors</span>
-                                <span class="od-inscription">Tap to explore<br>other sites<br>&amp; stores.</span>
-                                <span class="od-handle" aria-hidden="true"></span>
-                            </span>
-                        </a>
-                        <a class="od-join-link" href="offers-and-doors/get-your-door.html">Get your door</a>
-                    </aside>
                     <div class="book-share">
                         <span class="text-xs uppercase tracking-wider text-stone-400 font-semibold">Share:</span>
                         <div class="book-share-links">
@@ -339,6 +357,17 @@
                 </div>
             </div>
         </section>
+
+        <aside class="od-entrance mx-auto pb-5 pt-9 sm:pb-7 sm:pt-11" aria-label="Offers and Doors">
+            <a class="od-entry-link" href="offers-and-doors/" aria-label="Offers and Doors. Tap to explore other sites and stores.">
+                <span class="od-face">
+                    <span class="od-plaque">Offers<br>&amp; Doors</span>
+                    <span class="od-inscription">Tap to explore<br>other sites<br>&amp; stores.</span>
+                    <span class="od-handle" aria-hidden="true"></span>
+                </span>
+            </a>
+            <a class="od-join-link" href="offers-and-doors/get-your-door.html">Get your door</a>
+        </aside>
     </main>
 
     <footer class="bg-stone-950 text-stone-500 py-12 border-t border-stone-900">
