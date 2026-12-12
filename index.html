@@ -51,6 +51,13 @@
             grid-template-columns: minmax(0, 1fr);
             grid-template-areas: "stores" "share";
         }
+        .book-format-card h3,
+        .book-format-links a { font-size: clamp(1rem, 2.6cqi, 1.125rem); }
+        .book-format-card,
+        .book-format-links { column-gap: clamp(.85rem, 8cqi - 2rem, 2rem); }
+        @container (width < 36rem) {
+            .book-format-card { grid-template-columns: minmax(0, 1fr); }
+        }
         main > .od-entrance { width: 9.35rem; }
         @media (max-width: 51.99rem) {
             .book-feature-grid { grid-template-columns: min(35vw, 11rem) minmax(0, 1fr); }
