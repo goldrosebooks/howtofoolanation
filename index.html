@@ -86,6 +86,62 @@
                 font-size: clamp(2.3rem, 5.5vw, 3rem);
             }
         }
+        /* Apple Books holiday offer */
+        .ebook-sale {
+            container-type: inline-size;
+            padding: 1rem .85rem .68rem;
+            text-align: center;
+            background:
+                linear-gradient(115deg, #14110e, #0e0d0b) padding-box,
+                repeating-linear-gradient(135deg, #b52235 0 5px, #fff1d5 5px 10px) border-box;
+            box-shadow: inset 0 0 0 1px #ebc26f;
+            color: #d2c6b4;
+        }
+        .ebook-sale:not([hidden]) { display: block; }
+        .ebook-sale-holly { width: 4.25rem; top: -1rem; right: -.24rem; }
+        .ebook-sale h2 {
+            padding: 0;
+            font: 700 clamp(2.125rem, 17cqi, 3.25rem)/1.1 'Playfair Display', Georgia, serif;
+            color: #fffaf2;
+            text-transform: none;
+            letter-spacing: -.025em;
+        }
+        .ebook-sale .regular-price {
+            display: block;
+            width: fit-content;
+            margin: .32rem auto .65rem;
+            padding-inline: .35em;
+            font: 500 clamp(1.125rem, 8cqi, 1.45rem)/1.2 Inter, sans-serif;
+            text-decoration: none;
+            position: relative;
+        }
+        .ebook-sale .regular-price::after {
+            content: "";
+            position: absolute;
+            inset: calc(50% - .045em) 0 auto;
+            height: .09em;
+            background: #fff6e4;
+        }
+        .ebook-sale .apple-book-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .5em;
+            min-height: 2.75rem;
+            padding: .55em .4em;
+            border-radius: .4rem;
+            background: #fac95d;
+            color: #120f0b;
+            font: 700 clamp(.9rem, 6cqi, 1.125rem)/1.3 Inter, sans-serif;
+            text-decoration: none;
+        }
+        .apple-book-link svg { width: 1.48em; height: 1.48em; flex: none; }
+        .ebook-sale .apple-book-link:hover { background: #ffda83; }
+        .apple-book-link:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+        .ebook-sale .offer-expiry { margin: .5rem 0 0; font-size: clamp(.875rem, 5.5cqi, 1rem); line-height: 1.35; }
+        @media (width < 64rem) {
+            .book-heading-row .ebook-sale { width: 100%; max-width: 22rem; justify-self: center; }
+        }
     </style>
     <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
 </head>
@@ -123,14 +179,15 @@
                     </div>
                     <aside id="christmas-ebook-sale" class="ebook-sale" aria-labelledby="ebook-sale-title" hidden>
                         <img class="ebook-sale-holly" src="offers-and-doors/holiday-holly.webp" width="320" height="160" alt="">
-                        <div>
-                            <h2 id="ebook-sale-title">Apple Books offer</h2>
-                            <p class="ebook-sale-prices"><strong><span class="sr-only">Sale price </span>FREE</strong><s><span class="sr-only">Regular price </span>$12.99</s></p>
-                            <p class="ebook-sale-dates">U.S. · Through <time datetime="2027-01-31">Jan 31</time></p>
-                        </div>
-                        <div class="ebook-sale-links">
-                            <a href="https://apple.co/4qMV6HI" target="_blank" rel="noopener noreferrer">Get the ebook on Apple Books</a>
-                        </div>
+                        <h2 id="ebook-sale-title">Free ebook</h2>
+                        <s class="regular-price"><span class="sr-only">Regular price </span>$12.99</s>
+                        <a class="apple-book-link" href="https://apple.co/4qMV6HI" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 5Q9 1 2 3v18q7-2 14 2 7-4 14-2V3Q23 1 16 5Zm0 0v18"/>
+                            </svg>
+                            Get it on Apple Books
+                        </a>
+                        <p class="offer-expiry">U.S. offer ends <time datetime="2027-01-31">January 31</time></p>
                     </aside>
                 </div>
                 <div class="book-cover self-center">
