@@ -124,13 +124,12 @@
                     <aside id="christmas-ebook-sale" class="ebook-sale" aria-labelledby="ebook-sale-title" hidden>
                         <img class="ebook-sale-holly" src="offers-and-doors/holiday-holly.webp" width="320" height="160" alt="">
                         <div>
-                            <h2 id="ebook-sale-title">Holiday ebook sale</h2>
-                            <p class="ebook-sale-prices"><strong><span class="sr-only">Sale price </span>$3.99</strong><s><span class="sr-only">Regular price </span>$12.99</s></p>
-                            <p class="ebook-sale-dates">U.S. · <span id="ebook-sale-period">Starts Nov 27, ends</span> <time datetime="2026-12-31">Dec 31</time></p>
+                            <h2 id="ebook-sale-title">Apple Books offer</h2>
+                            <p class="ebook-sale-prices"><strong><span class="sr-only">Sale price </span>FREE</strong><s><span class="sr-only">Regular price </span>$12.99</s></p>
+                            <p class="ebook-sale-dates">U.S. · Through <time datetime="2027-01-31">Jan 31</time></p>
                         </div>
                         <div class="ebook-sale-links">
-                            <a href="https://apple.co/4qMV6HI" target="_blank" rel="noopener noreferrer">Apple Books</a>
-                            <a href="https://play.google.com/store/books/details/Kate_Heidrich_How_to_Fool_a_Nation?id=hjwCEgAAQBAJ" target="_blank" rel="noopener noreferrer">Google Play Books</a>
+                            <a href="https://apple.co/4qMV6HI" target="_blank" rel="noopener noreferrer">Get the ebook on Apple Books</a>
                         </div>
                     </aside>
                 </div>
@@ -409,20 +408,16 @@
     <script>
         (() => {
             const sale = document.getElementById('christmas-ebook-sale');
-            const period = document.getElementById('ebook-sale-period');
-            const starts = Date.parse('2026-11-27T00:00:00-06:00');
-            const ends = Date.parse('2027-01-01T00:00:00-06:00');
+            const starts = Date.parse('2026-12-13T00:00:00-06:00');
+            const ends = Date.parse('2027-02-01T00:00:00-06:00');
             let timer;
 
             function updateSale() {
                 clearTimeout(timer);
                 const now = Date.now();
-                sale.hidden = now >= ends;
-                if (sale.hidden) return;
-
-                const upcoming = now < starts;
-                period.textContent = upcoming ? 'Starts Nov 27, ends' : 'Through';
-                const nextChange = upcoming ? starts : ends;
+                sale.hidden = now < starts || now >= ends;
+                if (now >= ends) return;
+                const nextChange = now < starts ? starts : ends;
                 timer = setTimeout(updateSale, Math.min(nextChange - now, 86400000));
             }
 
