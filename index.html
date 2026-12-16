@@ -130,94 +130,37 @@
             .book-feature-grid { grid-template-columns: min(35vw, 11rem) minmax(0, 1fr); }
             .book-heading { align-self: center; }
         }
-        @media (44rem <= width < 64rem) {
-            .book-feature-grid:has(.ebook-sale:not([hidden])) {
-                grid-template-columns: 28vw minmax(0, 1fr);
-                grid-template-areas: "cover heading" "shopping shopping";
-                grid-template-rows: auto auto;
-            }
-            .book-heading-row:has(.ebook-sale:not([hidden])) {
-                grid-area: heading;
-                display: grid;
-                align-self: center;
-                gap: 1.5rem;
-            }
-            .book-heading-row:has(.ebook-sale:not([hidden])) .book-heading,
-            .book-heading-row .ebook-sale { grid-area: auto; }
-            .book-heading-row .ebook-sale { width: 100%; }
-            .book-heading-row:has(.ebook-sale:not([hidden])) #book-title {
-                font-size: clamp(2.3rem, 5.5vw, 3rem);
-            }
+        .book-brand {
+            color: white;
+            font: 800 1.45rem/1.15 'Playfair Display', Georgia, serif;
+            white-space: nowrap;
         }
-        /* Apple Books holiday offer */
-        .ebook-sale {
-            container-type: inline-size;
-            padding: 0;
+        .book-brand strong { color: #f33b40; font-weight: inherit; }
+        .book-brand small {
+            display: block;
+            color: #fbbf24;
+            font-size: .72em;
+            font-weight: 600;
+            margin-top: .16em;
+        }
+        header > div { flex-wrap: wrap; }
+        @media (width < 60rem) {
+            header > div > a { width: 100%; justify-content: center; }
+            header nav[aria-label="Main navigation"] { margin-left: 0; }
+            main [id] { scroll-margin-top: 8.5rem; }
+            .book-brand { font-size: 1.22rem; }
+        }
+        .book-heading { width: 100%; container-type: inline-size; }
+        #book-title {
+            margin: 0;
             text-align: center;
-            background:
-                linear-gradient(115deg, #173b2e, #142b23 65%, #14261f) padding-box,
-                repeating-linear-gradient(135deg, #b52235 0 5px, #fff1d5 5px 10px) border-box;
-            box-shadow: inset 0 0 0 1px #ebc26f;
-            color: #d2c6b4;
-        }
-        .ebook-sale:not([hidden]) { display: block; }
-        .ebook-sale-holly { width: 4.25rem; top: -1rem; right: -.24rem; }
-        .ebook-sale .apple-book-link {
-            display: block;
-            padding: 1rem .85rem .82rem;
-            color: inherit;
-            text-decoration: none;
-            border-radius: inherit;
-        }
-        .apple-book-link:focus-visible { outline: 3px solid #ffda83; outline-offset: 5px; }
-        .ebook-sale .regular-price {
-            display: block;
-            width: fit-content;
-            margin: .4rem auto .6rem;
-            padding-inline: .35em;
-            font: 500 clamp(1.125rem, 7.3cqi, 1.45rem)/1.2 Inter, sans-serif;
-            text-decoration: none;
-            position: relative;
-        }
-        .ebook-sale .regular-price::after {
-            content: "";
-            position: absolute;
-            inset: calc(50% - .045em) 0 auto;
-            height: .09em;
-            background: #fff6e4;
-        }
-        .ebook-sale h2 {
-            padding: 0;
-            font: 700 clamp(1.25rem, 10.3cqi, 2.25rem)/1.15 'Playfair Display', Georgia, serif;
-            color: #fffaf2;
-            text-transform: none;
+            color: #50a5ff;
+            font: 800 min(11.8cqi, 5.25rem)/1.12 'Playfair Display', Georgia, serif;
             letter-spacing: -.025em;
         }
-        .ebook-sale .apple-book-label {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: .5em;
-            min-height: 2.75rem;
-            margin: 0;
-            padding: .48em .35em;
-            border-radius: .4rem;
-            background: #fac95d;
-            color: #120f0b;
-            font: 700 clamp(1rem, 6.5cqi, 1.25rem)/1.25 Inter, sans-serif;
-            letter-spacing: normal;
-        }
-        .apple-book-label svg { width: 1.4em; height: 1.4em; flex: none; }
-        .apple-book-link:hover .apple-book-label { background: #ffda83; }
-        .ebook-sale .offer-store, .ebook-sale .offer-expiry { display: block; }
-        .ebook-sale .offer-expiry {
-            margin-top: .32rem;
-            font: 500 clamp(.9375rem, 5.8cqi, 1.125rem)/1.35 Inter, sans-serif;
-            color: #eee4d2;
-            letter-spacing: normal;
-        }
-        @media (width < 64rem) {
-            .book-heading-row .ebook-sale { width: 100%; max-width: 22rem; justify-self: center; }
+        #book-title span { display: block; color: #ff5158; }
+        @container (width < 18rem) {
+            #book-title { font-size: 18cqi; }
         }
     </style>
     <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
@@ -228,7 +171,7 @@
         <div class="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-1 px-2 py-2 min-[400px]:gap-2 min-[400px]:px-3 sm:min-h-20 sm:px-6 lg:px-8">
             <a href="#featured" aria-label="How to Fool a Nation home" class="flex shrink-0 items-center gap-2 sm:gap-3">
                 <span class="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-amber-500/30 bg-stone-900 p-1 sm:h-11 sm:w-11"><img src="GR-Logo.jpg" width="44" height="44" alt="" class="h-full w-full rounded-lg object-cover"></span>
-                <span class="hidden font-serif text-xl font-bold tracking-wide text-white lg:inline lg:text-2xl">HowToFool<span class="text-amber-500">ANation</span></span>
+                <span class="book-brand">How to <strong>Fool</strong> a Nation<small>A Political Story of America</small></span>
             </a>
             <nav aria-label="Main navigation" class="ml-auto flex shrink-0 items-center gap-1 font-medium text-stone-300 min-[500px]:gap-3 xl:ml-0 xl:gap-4">
                 <a href="#featured" class="hidden underline decoration-1 underline-offset-4 hover:text-amber-400 xl:inline">Overview</a>
@@ -251,26 +194,8 @@
             <div class="book-feature-grid">
                 <div class="book-heading-row">
                     <div class="book-heading">
-                        <h1 id="book-title" class="font-serif text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">How to Fool a Nation<span class="sr-only">: </span><span class="mt-1 block text-lg font-normal leading-tight tracking-normal text-amber-400 sm:mt-2 sm:text-3xl lg:text-4xl">A Political Story of America</span></h1>
-                        <p class="mt-3 text-sm font-medium text-amber-400 sm:text-base">By Kate Heidrich</p>
+                        <h1 id="book-title">Did the Parties <span>Really Switch?</span></h1>
                     </div>
-                    <aside id="christmas-ebook-sale" class="ebook-sale" aria-labelledby="ebook-sale-title" hidden>
-                        <img class="ebook-sale-holly" src="offers-and-doors/holiday-holly.webp" width="320" height="160" alt="">
-                        <a class="apple-book-link" href="https://apple.co/4qMV6HI" target="_blank" rel="noopener noreferrer">
-                            <h2 id="ebook-sale-title">
-                                The e-book is free
-                                <span class="offer-store">on Apple Books</span>
-                                <span class="offer-expiry">through <time datetime="2027-01-31">January 31st</time>.</span>
-                            </h2>
-                            <s class="regular-price"><span class="sr-only">Regular U.S. price </span>$12.99</s>
-                            <span class="apple-book-label">
-                                <svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M16 5Q9 1 2 3v18q7-2 14 2 7-4 14-2V3Q23 1 16 5Zm0 0v18"/>
-                                </svg>
-                                Click here to get it
-                            </span>
-                        </a>
-                    </aside>
                 </div>
                 <div class="book-cover self-center">
                     <img src="how-to-fool-a-nation-reader.webp" width="702" height="1083" fetchpriority="high" alt="A man in glasses turns a page of How to Fool a Nation by Kate Heidrich." class="block h-auto w-full rounded-xl border border-stone-700/70 shadow-2xl sm:rounded-2xl">
@@ -545,26 +470,6 @@
         </div>
     </footer>
 
-    <script>
-        (() => {
-            const sale = document.getElementById('christmas-ebook-sale');
-            const starts = Date.parse('2026-12-13T00:00:00-06:00');
-            const ends = Date.parse('2027-02-01T00:00:00-06:00');
-            let timer;
-
-            function updateSale() {
-                clearTimeout(timer);
-                const now = Date.now();
-                sale.hidden = now < starts || now >= ends;
-                if (now >= ends) return;
-                const nextChange = now < starts ? starts : ends;
-                timer = setTimeout(updateSale, Math.min(nextChange - now, 86400000));
-            }
-
-            updateSale();
-            window.addEventListener('pageshow', updateSale);
-        })();
-    </script>
     <script>
         (() => {
             let releaseTimer;
