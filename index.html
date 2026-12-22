@@ -110,10 +110,18 @@
     <link rel="stylesheet" href="learning-room/learning.css?v=portrait-decks">
     <link rel="stylesheet" href="offers-and-doors/doors.css?v=holiday-holly-2026">
     <style>
+        .book-feature-grid {
+            grid-template-areas: "cover shopping";
+            grid-template-rows: auto;
+            align-items: center;
+        }
         .book-feature-grid .book-shopping {
             grid-template-columns: minmax(0, 1fr);
-            grid-template-areas: "stores" "share";
+            grid-template-areas: "stores" "share" "channel";
+            padding-top: 0;
+            border-top: 0;
         }
+        .show-channel { grid-area: channel; min-width: 0; text-align: center; }
         .book-format-card h3,
         .book-format-links a { font-size: clamp(1rem, 2.6cqi, 1.125rem); }
         .book-format-card,
@@ -126,9 +134,29 @@
             .book-format-card { grid-template-columns: minmax(0, 1fr); }
         }
         main > .od-entrance { width: 9.35rem; }
-        @media (max-width: 51.99rem) {
-            .book-feature-grid { grid-template-columns: min(35vw, 11rem) minmax(0, 1fr); }
-            .book-heading { align-self: center; }
+        @media (42rem <= width < 60rem) {
+            .book-feature-grid {
+                grid-template-columns: 31vw minmax(0, 1fr);
+                grid-template-areas: "cover stores" "cover share" "channel channel";
+                row-gap: 1rem;
+            }
+            .book-feature-grid .book-shopping { display: contents; }
+        }
+        @media (width < 42rem) {
+            .book-feature-grid {
+                grid-template-columns: min(31vw, 9rem) minmax(0, 1fr);
+                grid-template-areas: "cover heading" "cover share" "formats formats" "channel channel";
+                grid-template-rows: 1fr 1fr auto auto;
+                row-gap: 1rem;
+            }
+            .book-feature-grid .book-shopping, .book-stores { display: contents; }
+            #get-the-book { grid-area: heading; align-self: end; text-align: center; margin-bottom: 0; }
+            .book-share { align-self: start; justify-content: center; }
+            .book-format-list { grid-area: formats; }
+        }
+        @media (width < 23rem) {
+            .book-share-links { gap: .25rem; justify-content: center; }
+            main #get-the-book, main #show { scroll-margin-top: 11rem; }
         }
         .book-brand {
             color: white;
@@ -150,18 +178,6 @@
             main [id] { scroll-margin-top: 8.5rem; }
             .book-brand { font-size: 1.22rem; }
         }
-        .book-heading { width: 100%; container-type: inline-size; }
-        #book-title {
-            margin: 0;
-            text-align: center;
-            color: #50a5ff;
-            font: 800 min(8.5cqi, 4.4rem)/1.12 'Playfair Display', Georgia, serif;
-            letter-spacing: -.025em;
-        }
-        #book-title span { display: block; color: #ff5158; font-size: min(11.8cqi, 5.25rem); }
-        @container (width < 18rem) {
-            #book-title, #book-title span { font-size: 16cqi; }
-        }
     </style>
     <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
 </head>
@@ -171,7 +187,7 @@
         <div class="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-1 px-2 py-2 min-[400px]:gap-2 min-[400px]:px-3 sm:min-h-20 sm:px-6 lg:px-8">
             <a href="#featured" aria-label="How to Fool a Nation home" class="flex shrink-0 items-center gap-2 sm:gap-3">
                 <span class="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-amber-500/30 bg-stone-900 p-1 sm:h-11 sm:w-11"><img src="GR-Logo.jpg" width="44" height="44" alt="" class="h-full w-full rounded-lg object-cover"></span>
-                <span class="book-brand">How to <strong>Fool</strong> a Nation<small>A Political Story of America</small></span>
+                <h1 id="book-title" class="book-brand">How to <strong>Fool</strong> a Nation<small>A Political Story of America</small></h1>
             </a>
             <nav aria-label="Main navigation" class="ml-auto flex shrink-0 items-center gap-1 font-medium text-stone-300 min-[500px]:gap-3 xl:ml-0 xl:gap-4">
                 <a href="#featured" class="hidden underline decoration-1 underline-offset-4 hover:text-amber-400 xl:inline">Overview</a>
@@ -190,19 +206,14 @@
     </header>
 
     <main>
-        <section id="featured" aria-labelledby="book-title" class="scroll-mt-20 bg-gradient-to-b from-stone-950 via-stone-900 to-stone-950 py-8 sm:py-10 lg:py-12">
+        <section id="featured" aria-labelledby="book-title" class="scroll-mt-20 bg-gradient-to-b from-stone-950 via-stone-900 to-stone-950 py-6 sm:py-8">
             <div class="book-feature-grid">
-                <div class="book-heading-row">
-                    <div class="book-heading">
-                        <h1 id="book-title">Did the Political Parties <span>Really Switch?</span></h1>
-                    </div>
-                </div>
                 <div class="book-cover self-center">
                     <img src="how-to-fool-a-nation-reader.webp" width="702" height="1083" fetchpriority="high" alt="A man in glasses turns a page of How to Fool a Nation by Kate Heidrich." class="block h-auto w-full rounded-xl border border-stone-700/70 shadow-2xl sm:rounded-2xl">
                 </div>
                 <div class="book-shopping">
-                    <section id="get-the-book" aria-labelledby="formats-heading" class="book-stores scroll-mt-24">
-                        <h2 id="formats-heading" class="mb-3 font-serif text-2xl font-bold text-white">Get the Book</h2>
+                    <section aria-labelledby="get-the-book" class="book-stores">
+                        <h2 id="get-the-book" class="scroll-mt-24 mb-3 font-serif text-2xl font-bold text-white">Get the Book</h2>
                         <div class="book-format-list">
                             <div class="book-format-card">
                                 <h3><i class="fa-solid fa-book" aria-hidden="true"></i>Paperback</h3>
@@ -254,28 +265,24 @@
                             </button>
                         </div>
                     </div>
+                    <h2 id="show-title" class="show-channel">
+                        <a href="https://www.youtube.com/@howtofoolanation" target="_blank" rel="noopener noreferrer" aria-label="Watch Let’s Party with Callan and Shane on YouTube" class="inline-flex max-w-full items-center gap-2 rounded-sm align-top hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300">
+                            <span class="inline-flex size-11 shrink-0 items-center justify-center rounded-xl bg-white text-3xl text-red-600" aria-hidden="true"><i class="fa-brands fa-youtube"></i></span>
+                            <img src="lets-party-show-logo.webp" width="640" height="200" alt="Let’s Party with Callan and Shane" class="block h-auto w-80 min-w-0 sm:w-[21.5rem] lg:w-[26rem]">
+                        </a>
+                    </h2>
                 </div>
             </div>
         </section>
 
-        <section id="show" aria-labelledby="show-title" class="scroll-mt-16 border-t border-stone-800 bg-stone-900 py-12 sm:scroll-mt-20 sm:py-16">
-            <div class="mx-auto max-w-6xl px-5 sm:px-8">
-                <div class="grid items-center gap-y-5 md:grid-cols-2 md:gap-x-10 lg:gap-x-14">
-                    <div class="flex min-w-0 items-center justify-center gap-3 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,21.5rem)_minmax(0,1fr)] lg:gap-2">
-                        <a href="https://www.youtube.com/@howtofoolanation" target="_blank" rel="noopener noreferrer" aria-label="Visit the YouTube channel" class="inline-flex size-11 shrink-0 items-center justify-center justify-self-end rounded-xl bg-white text-3xl text-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-600">
-                            <i class="fa-brands fa-youtube" aria-hidden="true"></i>
-                        </a>
-                        <h2 id="show-title" class="min-w-0">
-                            <img src="lets-party-show-logo.webp" width="640" height="200" alt="Let’s Party with Callan and Shane" class="mx-auto block h-auto w-80 max-w-full sm:w-[21.5rem]">
-                        </h2>
-                    </div>
-                    <div class="space-y-4">
-                        <p class="max-w-xl text-lg leading-relaxed text-stone-200"><em>Let’s Party with Callan and Shane</em> is an educational talk show about American political history.</p>
-                        <p class="max-w-xl text-base leading-relaxed text-stone-300 [container-type:inline-size]">In this series inspired by the book <span class="my-1 block text-balance font-serif text-[clamp(1.5em,9.6cqi,2em)] font-bold leading-tight tracking-tight text-white"><cite class="not-italic">How to <span class="text-[#ff4d4d]">Fool</span> a Nation</cite>,</span> Callan, a Democratic donkey, and Shane, a Republican elephant, sit down with figures from America’s past in imagined interviews about the events and decisions that shaped the country.</p>
-                    </div>
+        <section id="show" aria-labelledby="show-title" class="scroll-mt-16 border-t border-stone-800 bg-stone-900 pt-6 pb-12 sm:scroll-mt-20 sm:pt-8 sm:pb-16">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="space-y-2 sm:text-center sm:text-balance">
+                    <p class="text-lg leading-relaxed text-stone-200 lg:text-xl lg:leading-relaxed"><em>Let’s Party with Callan and Shane</em> is an educational talk show about American political history.</p>
+                    <p class="text-base leading-relaxed text-stone-300 lg:text-lg lg:leading-relaxed">In this series inspired by the book <cite class="whitespace-nowrap font-serif text-xl font-bold not-italic tracking-tight text-white lg:text-2xl">How to <span class="text-[#ff4d4d]">Fool</span> a Nation</cite>, Callan, a Democratic donkey, and Shane, a Republican elephant, sit down with figures from America’s past in imagined interviews about the events and decisions that shaped the country.</p>
                 </div>
                 <!-- Red borders mark episodes with a live YouTube video. -->
-                <div role="group" aria-label="Season One episode previews" class="mt-8 grid grid-cols-1 gap-x-3 gap-y-8 min-[520px]:grid-cols-2 sm:gap-x-5 md:grid-cols-3 lg:gap-x-6">
+                <div role="group" aria-label="Season One episode previews" class="mx-auto mt-12 grid max-w-[68rem] grid-cols-1 gap-x-3 gap-y-8 min-[520px]:grid-cols-2 sm:gap-x-5 md:grid-cols-3 lg:gap-x-6">
                     <figure class="min-w-0">
                         <p class="relative mb-2 whitespace-nowrap text-center text-sm font-semibold leading-snug text-amber-400 sm:text-base">
                             <span class="absolute inset-x-0 bottom-full mb-1 text-xs leading-4 tracking-wide sm:text-sm sm:leading-5">SEASON ONE</span>
