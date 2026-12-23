@@ -103,7 +103,7 @@
         "The man who held her had freed her in his will."
       ],
       "key": 0,
-      "why": "Elizabeth’s father was free. Lawmakers also considered her baptism and the extra years she’d worked. In 1656, a court recognized her freedom.",
+      "why": "Elizabeth’s father was free. Lawmakers also considered her baptism and the extra years she’d worked. In 1656, a court recognized her freedom. Six years later, in 1662, Virginia passed a law saying that a mother’s status determined whether her child was born free or enslaved.",
       "chapter": "Part 3 · Elizabeth Key and the Changing Law",
       "art": "court"
     },
