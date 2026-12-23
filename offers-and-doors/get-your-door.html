@@ -1,13 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Google tag -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T49V4FGP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,7 +10,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
     <link rel="stylesheet" href="../learning-room/learning.css">
     <link rel="stylesheet" href="doors.css">
-    <script defer src="https://tracker.metricool.com/resources/be.js" onload="beTracker.t({hash: '946ada2d94468058700c2093c305a040'})"></script>
+<link rel="stylesheet" href="/privacy-choices.css">
+<script defer src="/privacy-choices.js" data-container="GTM-T49V4FGP" data-metricool="946ada2d94468058700c2093c305a040"></script>
 </head>
 <body class="lr-page od-page">
 <header class="lr-bar"><div class="lr-bar-inner">
@@ -27,8 +21,9 @@
 <main class="od-form-page">
     <h1 class="lr-vh">Get your door</h1>
     <a class="od-form-fallback" href="https://docs.google.com/forms/d/e/1FAIpQLSeibgt3ShN1zohBKghGQejYHCxLyamOuE14um7KsFH28n1cdA/viewform" target="_blank" rel="noopener noreferrer">Open the form in its own tab</a>
-    <iframe class="od-form-frame" title="Get your door request form" src="https://docs.google.com/forms/d/e/1FAIpQLSeibgt3ShN1zohBKghGQejYHCxLyamOuE14um7KsFH28n1cdA/viewform?embedded=true"></iframe>
+    <button type="button" id="htfan-open-form" hidden>Load Google Form</button>
+    <iframe class="od-form-frame" title="Get your door request form" id="htfan-form" hidden data-src="https://docs.google.com/forms/d/e/1FAIpQLSeibgt3ShN1zohBKghGQejYHCxLyamOuE14um7KsFH28n1cdA/viewform?embedded=true"></iframe>
 </main>
-<footer style="text-align:center;padding:1rem;color:inherit;font:14px system-ui,sans-serif"><a href="/privacy.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Privacy Policy</a></footer>
+<footer style="text-align:center;padding:1rem;color:inherit;font:14px system-ui,sans-serif"><a href="/privacy.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Privacy Policy</a><button type="button" data-privacy-choices hidden aria-controls="htfan-privacy" aria-expanded="false">Privacy choices</button></footer>
 </body>
 </html>

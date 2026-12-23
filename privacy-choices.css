@@ -1,0 +1,110 @@
+#htfan-privacy[hidden], [data-privacy-choices][hidden], #htfan-open-form[hidden], #htfan-form[hidden] {
+  display: none !important;
+}
+[data-privacy-choices] {
+  appearance: none;
+  padding: .45em 0;
+  margin: 0 0 0 1em;
+  background: none;
+  border: 0;
+  font: inherit;
+  line-height: 1.4;
+  color: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.htfan-standalone { text-align: center; font: 14px system-ui,sans-serif; }
+.htfan-standalone [data-privacy-choices], #htfan-open-form {
+  margin-left: 0;
+}
+#htfan-privacy {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 2147483646;
+  bottom: max(14px, env(safe-area-inset-bottom, 0px));
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: min(58rem, calc(100% - 28px));
+  max-height: 83vh;
+  max-height: 83dvh;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.15rem 2.9rem 1.15rem 1.4rem;
+  background: #1d1915;
+  color: #f6f1e8;
+  border: 1px solid #89704a;
+  border-radius: 14px;
+  box-shadow: 0 6px 32px #0005;
+  text-align: left;
+  font: 400 15px/1.45 system-ui, sans-serif;
+  letter-spacing: normal;
+  color-scheme: dark;
+}
+#htfan-privacy h2 {
+  margin: 0 0 .35rem;
+  font: 700 1.32rem/1.15 Georgia, serif;
+  letter-spacing: normal;
+  color: #ffe3a8;
+}
+#htfan-privacy p { margin: 0; font: inherit; color: inherit; }
+#htfan-privacy a { color: #ffda8e; text-decoration: underline; text-underline-offset: 3px; }
+#htfan-privacy #htfan-status { margin-top: .35rem; color: #ffda8e; font-weight: 600; }
+#htfan-privacy .htfan-actions {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(6.1rem,1fr));
+  gap: .65rem;
+}
+#htfan-privacy button, #htfan-open-form {
+  appearance: none;
+  box-sizing: border-box;
+  cursor: pointer;
+  background: #ffda8e;
+  color: #271b09;
+  border: 1px solid #ffda8e;
+  border-radius: 8px;
+  margin: 0;
+  padding: .6rem 1rem;
+  min-height: 44px;
+  font: 650 16px/1.3 system-ui,sans-serif;
+  text-align: center;
+}
+#htfan-open-form { display: block; margin: 1rem .6rem; }
+#htfan-privacy button:hover, #htfan-open-form:hover { background: #ffe7b8; }
+#htfan-privacy #htfan-close {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  background: transparent;
+  color: #f6f1e8;
+  border: 0;
+  font: 400 25px/1 system-ui,sans-serif;
+  width: 44px;
+  padding: 0;
+}
+#htfan-privacy #htfan-close:hover { color: #ffda8e; }
+#htfan-privacy :focus-visible, [data-privacy-choices]:focus-visible, #htfan-open-form:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+#htfan-privacy button:focus-visible, #htfan-open-form:focus-visible { outline-color: #fff; }
+#htfan-privacy #htfan-close:focus-visible { outline-offset: -5px; }
+@media (max-width: 46rem) {
+  #htfan-privacy {
+    display: block;
+    width: calc(100% - 20px);
+    padding: 1rem;
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+  }
+  #htfan-privacy h2 { padding-right: 1.8rem; }
+  #htfan-privacy .htfan-actions { grid-template-columns: repeat(2,minmax(0,1fr)); margin-top: .8rem; }
+  #htfan-privacy .htfan-actions button { padding-inline: .3rem; }
+}
+@media print {
+  #htfan-privacy, [data-privacy-choices], #htfan-open-form { display: none !important; }
+}
