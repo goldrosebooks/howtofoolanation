@@ -18,7 +18,7 @@
 .study-chooser summary { min-height: 2.75rem; padding-block: .55rem; cursor: pointer; font-weight: 600; }
 .study-selection-count { margin-left: .45rem; color: var(--lr-muted); font-size: .9rem; font-weight: 400; }
 .study-deck-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .55rem; }
-.study-chooser.is-long .study-deck-list { max-height: min(48vh, 25rem); overflow: auto; padding: .3rem; }
+.study-room:not(.is-empty) .study-chooser.is-long .study-deck-list { max-height: min(48vh, 25rem); overflow: auto; padding: .3rem; }
 .study-choice {
     display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .8rem;
     width: 100%; text-align: left; color: var(--lr-text); cursor: pointer;
