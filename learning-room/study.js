@@ -224,7 +224,7 @@ async function startRoom() {
             deck, element, key, cards: null, image, wordCard,
             picker: element.querySelector('.study-year'), match: element.querySelector('.study-match')
         };
-        const pickerLabels = {word: 'Choose a word in ', president: 'Choose a president in ', year: 'Jump to year in '};
+        const pickerLabels = {word: 'Choose a word in ', president: 'Choose a president in ', state: 'Choose a state in ', year: 'Jump to year in '};
         panel.picker.setAttribute('aria-label', pickerLabels[deck.unit] + deck.name);
         if (isWordDeck) {
             panel.wordCount = document.createElement('span');
