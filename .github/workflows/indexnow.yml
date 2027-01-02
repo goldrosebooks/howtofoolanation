@@ -1,0 +1,86 @@
+name: Notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - sitemap.xml
+      - .github/workflows/indexnow.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      COMMIT: ${{ github.sha }}
+      PREVIOUS: ${{ github.event.before }}
+      REPOSITORY: ${{ github.repository }}
+      EVENT: ${{ github.event_name }}
+    steps:
+      - name: Notify participating search engines after sitemap deployment
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          host = "www.howtofoolanation.com"
+          origin = "https://" + host
+          key = "2ffdca440d1ea90887839ccfcd2fb14a"
+          key_url = origin + "/" + key + ".txt"
+          headers = {"User-Agent": "HowToFoolANation-IndexNow/1.0"}
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=15) as r:
+                  return r.read()
+          repo = os.environ["REPOSITORY"]
+          commit = os.environ["COMMIT"]
+          before = os.environ.get("PREVIOUS", "")
+          expected = get(f"https://raw.githubusercontent.com/{repo}/{commit}/sitemap.xml")
+          for attempt in range(10):
+              try:
+                  site = get(origin + "/sitemap.xml")
+                  if site == expected and get(key_url).decode().strip() == key:
+                      break
+              except (OSError, ValueError):
+                  pass
+              time.sleep(15)
+          else:
+              raise SystemExit("Live sitemap or verification key not ready. No URLs submitted.")
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          def urls(data):
+              return {x.text.strip() for x in ET.fromstring(data).findall("s:url/s:loc", ns)
+                      if x.text and urllib.parse.urlsplit(x.text.strip()).netloc == host
+                      and urllib.parse.urlsplit(x.text.strip()).scheme == "https"}
+          current = urls(expected)
+          if os.environ.get("EVENT") == "workflow_dispatch" or not before or int(before, 16) == 0:
+              selected = current
+          else:
+              comparison = json.loads(get(f"https://api.github.com/repos/{repo}/compare/{before}...{commit}"))
+              files = comparison.get("files", [])
+              initial = any(f["filename"] == ".github/workflows/indexnow.yml" and f["status"] == "added" for f in files)
+              if initial:
+                  selected = current
+              else:
+                  old = urls(get(f"https://raw.githubusercontent.com/{repo}/{before}/sitemap.xml"))
+                  changed = set()
+                  for f in files:
+                      p = f["filename"]
+                      if p.endswith(".html") and f["status"] != "removed":
+                          path = "/" + p
+                          if path.endswith("/index.html"):
+                              path = path[:-len("index.html")]
+                          changed.add(origin + path)
+                  selected = (current - old) | (current & changed) | (old - current)
+          if not selected:
+              print("No changed sitemap URLs to notify.")
+              raise SystemExit(0)
+          payload = json.dumps({"host":host, "key":key, "keyLocation":key_url, "urlList":sorted(selected)}).encode()
+          request = urllib.request.Request("https://api.indexnow.org/indexnow", data=payload, headers={"Content-Type":"application/json; charset=utf-8", **headers})
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print(f"IndexNow HTTP {response.status}: {len(selected)} URL notifications.")
+              if response.status not in (200, 202):
+                  raise SystemExit("Unexpected response")
+          PY
